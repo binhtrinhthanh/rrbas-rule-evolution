@@ -1,0 +1,174 @@
+% Runtime for SOLUTION for SETUP_CONSTANTS: 38 ms (walltime: 39 ms)
+% Runtime to FINALISE SETUP_CONSTANTS: 0 ms (walltime: 0 ms)
+% NOT INITIALISING MACHINE (not required)
+% Checking ASSERTIONS: 
+
+==> /* truth */ SafeStates <: STATE
+TRUE
+TRUE   (0 ms + 2 ms =  2 ms)
+
+==> InitialStates <: SafeStates
+TRUE
+TRUE   (5 ms + 2 ms =  7 ms)
+
+==> InitialStates /= {}
+TRUE
+TRUE   (1 ms + 1 ms =  2 ms)
+
+==> /* truth */ guard : RULE <-> STATE
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> step : RULE * STATE --> STATE
+TRUE
+TRUE   (9 ms + 18 ms =  27 ms)
+
+==> env[SafeStates] <: SafeStates
+TRUE
+TRUE   (4 ms + 1 ms =  5 ms)
+FORALL domain computed: r : C0
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (36 ms + 2 ms =  38 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> R0 <: C0
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> rank0 : R0 >-> NATURAL
+TRUE
+TRUE   (1 ms + 7 ms =  8 ms)
+
+==> K = K~
+TRUE
+TRUE   (1 ms + 2 ms =  3 ms)
+FORALL domain computed: /* truth */ r : RULE
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+FORALL domain computed: x /= {}
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (1 ms + 2 ms =  3 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (4 ms + 0 ms =  4 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (2 ms + 0 ms =  2 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : x & H[{r}] /\ x = {})
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> D <: SafeStates
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> Pre : requirements --> POW(STATE)
+TRUE
+TRUE   (1 ms + 2 ms =  3 ms)
+
+==> Post : requirements --> POW(STATE)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> R0 * R0 /\ K = {}
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+FORALL domain computed: r : R0
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (8 ms + 0 ms =  8 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 2 ms =  2 ms)
+FORALL domain computed: s : D
+
+==> #r.(r : R0 & r |-> s : guard)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> #r.(r : R0 & r |-> s : guard)
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+FORALL domain computed: d : requirements
+
+==> !s.(s : Pre(d) /\ SafeStates => #r.(r : R0 & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : R0 & q /= r & q |-> s : guard => rank0(r) > rank0(q))))
+TRUE
+TRUE   (4 ms + 1 ms =  5 ms)
+=======
+SUMMARY (ASSERTIONS)
+=======
+19 predicates (39 after expansion): 19 TRUE (39 after expansion), 0 FALSE (0 after expansion), 0 UNKNOWN (0 after expansion) (0 timeouts)
+158 ms to analyse ASSERTIONS
+[total/19,total_after_expansion/39,true/19,true_after_expansion/39,false/0,false_after_expansion/0,unknown/0,unknown_after_expansion/0,timeout/0,runtime/158,enum_warning/0]
+% Finished checking ASSERTIONS of Witness
+

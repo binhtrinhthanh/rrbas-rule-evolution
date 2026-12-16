@@ -1,0 +1,16 @@
+rodin-complete.tgz: OK
+Picked up JAVA_TOOL_OPTIONS: -Drrb.autoTactic=com.clearsy.atelierb.provers.core.pp
+Picked up JAVA_TOOL_OPTIONS: -Drrb.autoTactic=com.clearsy.atelierb.provers.core.pp
+AUTO PROFILE: com.clearsy.atelierb.provers.core.pp
+BUILD GPCA-PartitionedCertificates [BuildCommand(org.rodinp.core.rodinbuilder)]
+PROVER PartitionedCertificates pending=0 broken=0
+!SESSION 2026-12-12 10:43:00.846 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.13.1
+java.vendor=Debian
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en
+Framework arguments:  -application batch.rrb.build /workspace/scratch/4b8f8e683dc7/rrbas-proof-continuation/GPCA-Partitioned-CleanReplay GPCA-PartitionedCertificates
+Command-line arguments:  -data /tmp/rrbas-rodin-install/ws-gpca-partition-repeat -clean -consoleLog -application batch.rrb.build /workspace/scratch/4b8f8e683dc7/rrbas-proof-continuation/GPCA-Partitioned-CleanReplay GPCA-PartitionedCertificates
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-12-12 10:43:07.721
+!MESSAGE The workspace will exit with unsaved changes in this session.

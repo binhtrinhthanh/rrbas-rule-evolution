@@ -1,0 +1,207 @@
+% Runtime for SOLUTION for SETUP_CONSTANTS: 190 ms (walltime: 204 ms)
+% Runtime to FINALISE SETUP_CONSTANTS: 0 ms (walltime: 0 ms)
+% NOT INITIALISING MACHINE (not required)
+% Checking ASSERTIONS: 
+Checking Static Assertions
+
+==> SafeStates <: STATE
+TRUE
+TRUE   (3 ms + 4 ms =  7 ms)
+
+==> InitialStates <: SafeStates
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> InitialStates /= {}
+TRUE
+TRUE   (1 ms + 1 ms =  2 ms)
+
+==> guard : RULE <-> STATE
+TRUE
+TRUE   (4 ms + 2 ms =  6 ms)
+
+==> step : RULE * STATE --> STATE
+TRUE
+TRUE   (7 ms + 21 ms =  28 ms)
+
+==> env : STATE <-> STATE
+TRUE
+TRUE   (4 ms + 9 ms =  13 ms)
+
+==> env[SafeStates] <: SafeStates
+TRUE
+TRUE   (5 ms + 1 ms =  6 ms)
+
+==> C0 <: RULE
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+FORALL domain computed: r : C0
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (7 ms + 4 ms =  11 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (1 ms + 1 ms =  2 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> R0 <: C0
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> rank0 : R0 >-> NATURAL
+TRUE
+TRUE   (3 ms + 4 ms =  7 ms)
+
+==> K : RULE <-> RULE
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> K = K~
+TRUE
+TRUE   (1 ms + 1 ms =  2 ms)
+FORALL domain computed: r : RULE
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> H : RULE <-> RULE
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !x.(x <: RULE & x /= {} => #r.(r : x & H[{r}] /\ x = {}))
+TRUE
+TRUE   (7 ms + 1 ms =  8 ms)
+
+==> D <: SafeStates
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> Pre : requirements --> POW(STATE)
+TRUE
+TRUE   (1 ms + 2 ms =  3 ms)
+
+==> Post : requirements --> POW(STATE)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> R0 * R0 /\ K = {}
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+FORALL domain computed: r : R0
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (1 ms + 6 ms =  7 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : D => #r.(r : R0 & r |-> s : guard))
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+FORALL domain computed: d : requirements
+
+==> !s.(s : Pre(d) /\ SafeStates => #r.(r : R0 & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : R0 & q /= r & q |-> s : guard => rank0(r) > rank0(q))))
+TRUE
+TRUE   (35 ms + 29 ms =  64 ms)
+
+==> {1,2,3,4,5,6,7,8,9,11,12} = {r|r : RULE & !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)}
+TRUE
+TRUE   (3 ms + 4 ms =  7 ms)
+
+==> !s.(s : D => #r.(r : R0 & r |-> s : guard & !q.(q : R0 & q /= r & q |-> s : guard => rank0(r) > rank0(q))))
+TRUE
+TRUE   (24 ms + 25 ms =  49 ms)
+=======
+SUMMARY (ASSERTIONS (static))
+=======
+25 predicates (46 after expansion): 25 TRUE (46 after expansion), 0 FALSE (0 after expansion), 0 UNKNOWN (0 after expansion) (0 timeouts)
+297 ms to analyse ASSERTIONS (static)
+Checking Dynamic Assertions
+=======
+SUMMARY (ASSERTIONS (dynamic))
+=======
+0 predicates: 0 TRUE, 0 FALSE, 0 UNKNOWN (0 timeouts)
+0 ms to analyse ASSERTIONS (dynamic)
+[total/25,total_after_expansion/46,true/25,true_after_expansion/46,false/0,false_after_expansion/0,unknown/0,unknown_after_expansion/0,timeout/0,runtime/297,enum_warning/0]
+% Finished checking ASSERTIONS of GPCAContracts
+

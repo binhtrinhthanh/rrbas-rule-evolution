@@ -1,0 +1,18 @@
+{
+  "proposals": 1800,
+  "accepted": 888,
+  "mismatches": 0,
+  "certificate_prepare_median_us": 1738.779,
+  "all_full-direct_median_us": 1292.364,
+  "all_full-direct_p95_us": 1722.149,
+  "all_incremental_median_us": 6.204,
+  "all_incremental_p95_us": 11.967,
+  "accepted_full-direct_median_us": 1417.7334999999998,
+  "accepted_full-direct_p95_us": 1866.684,
+  "accepted_incremental_median_us": 7.3605,
+  "accepted_incremental_p95_us": 13.19,
+  "rejected_full-direct_median_us": 969.375,
+  "rejected_full-direct_p95_us": 1362.818,
+  "rejected_incremental_median_us": 4.757,
+  "rejected_incremental_p95_us": 9.765
+}

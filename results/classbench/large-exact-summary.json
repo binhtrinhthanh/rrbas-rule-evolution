@@ -1,0 +1,18 @@
+[
+  {
+    "n": 1024,
+    "decisive": 120,
+    "sample_disagreement": 0,
+    "accepted": 116,
+    "proposals": 120,
+    "controls": 4
+  },
+  {
+    "n": 2572,
+    "decisive": 120,
+    "sample_disagreement": 0,
+    "accepted": 114,
+    "proposals": 120,
+    "controls": 4
+  }
+]

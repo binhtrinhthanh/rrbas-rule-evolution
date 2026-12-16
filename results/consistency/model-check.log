@@ -1,0 +1,11 @@
+% Runtime for SOLUTION for SETUP_CONSTANTS: 41 ms (walltime: 40 ms)
+% Runtime to FINALISE SETUP_CONSTANTS: 0 ms (walltime: 0 ms)
+
+ALL OPERATIONS COVERED
+% Model checking finished, all open states visited
+Model checking time: 232 ms (231 ms walltime)
+States analysed: 46
+Transitions fired: 431
+No counter example found. ALL states visited.
+
+

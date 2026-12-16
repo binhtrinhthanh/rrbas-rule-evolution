@@ -1,0 +1,6 @@
+RRBAS-Verified-Continuation/generic/Generic-WithMaxLemma
+CertifiedController 14 {'automatic': 14} {'certificate_soundness': 1, 'INITIALISATION': 4, 'React': 3, 'Certify': 3, 'UpdateRules': 3}
+DynamicRuleDomain 11 {'automatic': 10, 'interactive': 1} {'initial_certificate_contract': 1, 'initial_precedence': 1, 'initial_response': 1, 'ran_finite': 1, 'ran_nonempty': 1, 'max_member': 2, 'max_bound': 2, 'max_rule': 2}
+ResponsePreservingController 14 {'automatic': 13, 'interactive': 1} {'precedence': 1, 'response': 1, 'availability': 2, 'INITIALISATION': 4, 'UpdateRules': 6}
+SafeReaction 4 {'automatic': 4} {'INITIALISATION': 2, 'React': 1, 'Environment': 1}
+total 43 {'automatic': 41, 'interactive': 2}

@@ -1,0 +1,463 @@
+% unused_constants(7,[FRAME,OUT,frameOf,outOf,pending,structural,valid])
+% Runtime for SOLUTION for SETUP_CONSTANTS: 172 ms (walltime: 189 ms)
+% Runtime to FINALISE SETUP_CONSTANTS: 1 ms (walltime: 1 ms)
+% NOT INITIALISING MACHINE (not required)
+% Checking ASSERTIONS: 
+
+==> SafeStates <: STATE
+TRUE
+TRUE   (3 ms + 3 ms =  6 ms)
+
+==> InitialStates <: SafeStates
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> InitialStates /= {}
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> guard : RULE <-> STATE
+TRUE
+TRUE   (4 ms + 3 ms =  7 ms)
+
+==> step : RULE * STATE --> STATE
+TRUE
+TRUE   (6 ms + 19 ms =  25 ms)
+
+==> env : STATE <-> STATE
+TRUE
+TRUE   (4 ms + 8 ms =  12 ms)
+
+==> env[SafeStates] <: SafeStates
+TRUE
+TRUE   (6 ms + 1 ms =  7 ms)
+
+==> C0 <: RULE
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+FORALL domain computed: r : C0
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (6 ms + 3 ms =  9 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> R0 <: C0
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> rank0 : R0 >-> NATURAL
+TRUE
+TRUE   (2 ms + 4 ms =  6 ms)
+
+==> K : RULE <-> RULE
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> K = K~
+TRUE
+TRUE   (1 ms + 1 ms =  2 ms)
+FORALL domain computed: r : RULE
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> (r |-> r) /: K
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> H : RULE <-> RULE
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !x.(x <: RULE & x /= {} => #r.(r : x & H[{r}] /\ x = {}))
+TRUE
+TRUE   (7 ms + 0 ms =  7 ms)
+
+==> D <: SafeStates
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> Pre : requirements --> POW(STATE)
+TRUE
+TRUE   (4 ms + 1 ms =  5 ms)
+
+==> Post : requirements --> POW(STATE)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> R0 * R0 /\ K = {}
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+FORALL domain computed: r : R0
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 6 ms =  6 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : R0 & r |-> q : H => rank0(r) > rank0(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : D => #r.(r : R0 & r |-> s : guard))
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+FORALL domain computed: d : requirements
+
+==> !s.(s : Pre(d) /\ SafeStates => #r.(r : R0 & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : R0 & q /= r & q |-> s : guard => rank0(r) > rank0(q))))
+TRUE
+TRUE   (35 ms + 28 ms =  63 ms)
+
+==> {1,2,3,4,5,6,7,8,9,11,12} = {r|r : RULE & !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)}
+TRUE
+TRUE   (4 ms + 3 ms =  7 ms)
+
+==> !s.(s : D => #r.(r : R0 & r |-> s : guard & !q.(q : R0 & q /= r & q |-> s : guard => rank0(r) > rank0(q))))
+TRUE
+TRUE   (23 ms + 24 ms =  47 ms)
+
+==> candRules(1) <: caseCertified(1)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRank(1) : candRules(1) >-> NATURAL
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> candRules(1) * candRules(1) /\ K = {}
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+FORALL domain computed: r : candRules(1)
+
+==> !q.(q : candRules(1) & r |-> q : H => candRank(1)(r) > candRank(1)(q))
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> !q.(q : candRules(1) & r |-> q : H => candRank(1)(r) > candRank(1)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(1) & r |-> q : H => candRank(1)(r) > candRank(1)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(1) & r |-> q : H => candRank(1)(r) > candRank(1)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(1) & r |-> q : H => candRank(1)(r) > candRank(1)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(1) & r |-> q : H => candRank(1)(r) > candRank(1)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : D => #r.(r : candRules(1) & r |-> s : guard))
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+FORALL domain computed: d : requirements
+
+==> !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(1) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(1) & q /= r & q |-> s : guard => candRank(1)(r) > candRank(1)(q))))
+TRUE
+TRUE   (28 ms + 28 ms =  56 ms)
+
+==> not(candRules(2) <: caseCertified(2) & candRank(2) : candRules(2) >-> NATURAL & candRules(2) * candRules(2) /\ K = {} & !r.(r : candRules(2) => !q.(q : candRules(2) & r |-> q : H => candRank(2)(r) > candRank(2)(q))) & !s.(s : D => #r.(r : candRules(2) & r |-> s : guard)) & !d.(d : requirements => !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(2) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(2) & q /= r & q |-> s : guard => candRank(2)(r) > candRank(2)(q))))))
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> candRules(3) <: caseCertified(3)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRank(3) : candRules(3) >-> NATURAL
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRules(3) * candRules(3) /\ K = {}
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+FORALL domain computed: r : candRules(3)
+
+==> !q.(q : candRules(3) & r |-> q : H => candRank(3)(r) > candRank(3)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(3) & r |-> q : H => candRank(3)(r) > candRank(3)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(3) & r |-> q : H => candRank(3)(r) > candRank(3)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(3) & r |-> q : H => candRank(3)(r) > candRank(3)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(3) & r |-> q : H => candRank(3)(r) > candRank(3)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(3) & r |-> q : H => candRank(3)(r) > candRank(3)(q))
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> !q.(q : candRules(3) & r |-> q : H => candRank(3)(r) > candRank(3)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : D => #r.(r : candRules(3) & r |-> s : guard))
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+FORALL domain computed: d : requirements
+
+==> !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(3) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(3) & q /= r & q |-> s : guard => candRank(3)(r) > candRank(3)(q))))
+TRUE
+TRUE   (30 ms + 29 ms =  59 ms)
+
+==> candRules(4) <: caseCertified(4)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRank(4) : candRules(4) >-> NATURAL
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRules(4) * candRules(4) /\ K = {}
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+FORALL domain computed: r : candRules(4)
+
+==> !q.(q : candRules(4) & r |-> q : H => candRank(4)(r) > candRank(4)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(4) & r |-> q : H => candRank(4)(r) > candRank(4)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(4) & r |-> q : H => candRank(4)(r) > candRank(4)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(4) & r |-> q : H => candRank(4)(r) > candRank(4)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(4) & r |-> q : H => candRank(4)(r) > candRank(4)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(4) & r |-> q : H => candRank(4)(r) > candRank(4)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(4) & r |-> q : H => candRank(4)(r) > candRank(4)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : D => #r.(r : candRules(4) & r |-> s : guard))
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+FORALL domain computed: d : requirements
+
+==> !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(4) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(4) & q /= r & q |-> s : guard => candRank(4)(r) > candRank(4)(q))))
+TRUE
+TRUE   (31 ms + 29 ms =  60 ms)
+
+==> not(candRules(5) <: caseCertified(5) & candRank(5) : candRules(5) >-> NATURAL & candRules(5) * candRules(5) /\ K = {} & !r.(r : candRules(5) => !q.(q : candRules(5) & r |-> q : H => candRank(5)(r) > candRank(5)(q))) & !s.(s : D => #r.(r : candRules(5) & r |-> s : guard)) & !d.(d : requirements => !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(5) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(5) & q /= r & q |-> s : guard => candRank(5)(r) > candRank(5)(q))))))
+TRUE
+TRUE   (29 ms + 22 ms =  51 ms)
+
+==> candRules(6) <: caseCertified(6)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRank(6) : candRules(6) >-> NATURAL
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRules(6) * candRules(6) /\ K = {}
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+FORALL domain computed: r : candRules(6)
+
+==> !q.(q : candRules(6) & r |-> q : H => candRank(6)(r) > candRank(6)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(6) & r |-> q : H => candRank(6)(r) > candRank(6)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(6) & r |-> q : H => candRank(6)(r) > candRank(6)(q))
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+
+==> !q.(q : candRules(6) & r |-> q : H => candRank(6)(r) > candRank(6)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(6) & r |-> q : H => candRank(6)(r) > candRank(6)(q))
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+
+==> !q.(q : candRules(6) & r |-> q : H => candRank(6)(r) > candRank(6)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(6) & r |-> q : H => candRank(6)(r) > candRank(6)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : D => #r.(r : candRules(6) & r |-> s : guard))
+TRUE
+TRUE   (1 ms + 0 ms =  1 ms)
+FORALL domain computed: d : requirements
+
+==> !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(6) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(6) & q /= r & q |-> s : guard => candRank(6)(r) > candRank(6)(q))))
+TRUE
+TRUE   (31 ms + 29 ms =  60 ms)
+
+==> not(candRules(7) <: caseCertified(7) & candRank(7) : candRules(7) >-> NATURAL & candRules(7) * candRules(7) /\ K = {} & !r.(r : candRules(7) => !q.(q : candRules(7) & r |-> q : H => candRank(7)(r) > candRank(7)(q))) & !s.(s : D => #r.(r : candRules(7) & r |-> s : guard)) & !d.(d : requirements => !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(7) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(7) & q /= r & q |-> s : guard => candRank(7)(r) > candRank(7)(q))))))
+TRUE
+TRUE   (2 ms + 1 ms =  3 ms)
+
+==> not(candRules(8) <: caseCertified(8) & candRank(8) : candRules(8) >-> NATURAL & candRules(8) * candRules(8) /\ K = {} & !r.(r : candRules(8) => !q.(q : candRules(8) & r |-> q : H => candRank(8)(r) > candRank(8)(q))) & !s.(s : D => #r.(r : candRules(8) & r |-> s : guard)) & !d.(d : requirements => !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(8) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(8) & q /= r & q |-> s : guard => candRank(8)(r) > candRank(8)(q))))))
+TRUE
+TRUE   (1 ms + 1 ms =  2 ms)
+
+==> candRules(9) <: caseCertified(9)
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRank(9) : candRules(9) >-> NATURAL
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> candRules(9) * candRules(9) /\ K = {}
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+FORALL domain computed: r : candRules(9)
+
+==> !q.(q : candRules(9) & r |-> q : H => candRank(9)(r) > candRank(9)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(9) & r |-> q : H => candRank(9)(r) > candRank(9)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(9) & r |-> q : H => candRank(9)(r) > candRank(9)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(9) & r |-> q : H => candRank(9)(r) > candRank(9)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !q.(q : candRules(9) & r |-> q : H => candRank(9)(r) > candRank(9)(q))
+TRUE
+TRUE   (0 ms + 0 ms =  0 ms)
+
+==> !s.(s : D => #r.(r : candRules(9) & r |-> s : guard))
+TRUE
+TRUE   (0 ms + 1 ms =  1 ms)
+FORALL domain computed: d : requirements
+
+==> !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(9) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(9) & q /= r & q |-> s : guard => candRank(9)(r) > candRank(9)(q))))
+TRUE
+TRUE   (26 ms + 27 ms =  53 ms)
+
+==> certifiable = {r|r : RULE & !s.(s : SafeStates & r |-> s : guard => step(r |-> s) : SafeStates)}
+TRUE
+TRUE   (3 ms + 3 ms =  6 ms)
+
+==> eligibleConfigurations = {i|i : CANDIDATE_IDS & candRank(i) : candRules(i) >-> NATURAL & candRules(i) * candRules(i) /\ K = {} & !r.(r : candRules(i) => !q.(q : candRules(i) & r |-> q : H => candRank(i)(r) > candRank(i)(q))) & !s.(s : D => #r.(r : candRules(i) & r |-> s : guard)) & !d.(d : requirements => !s.(s : Pre(d) /\ SafeStates => #r.(r : candRules(i) & r |-> s : guard & step(r |-> s) : Post(d) & !q.(q : candRules(i) & q /= r & q |-> s : guard => candRank(i)(r) > candRank(i)(q)))))}
+TRUE
+TRUE   (70238 ms + 70343 ms =  140581 ms)
+=======
+SUMMARY (ASSERTIONS)
+=======
+61 predicates (109 after expansion): 61 TRUE (109 after expansion), 0 FALSE (0 after expansion), 0 UNKNOWN (0 after expansion) (0 timeouts)
+141235 ms to analyse ASSERTIONS
+[total/61,total_after_expansion/109,true/61,true_after_expansion/109,false/0,false_after_expansion/0,unknown/0,unknown_after_expansion/0,timeout/0,runtime/141235,enum_warning/0]
+% Finished checking ASSERTIONS of GPCADynamicCached
+

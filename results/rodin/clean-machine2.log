@@ -1,0 +1,54 @@
+rodin-complete.tgz: OK
+Picked up JAVA_TOOL_OPTIONS: -Drrb.scriptMachine=true -Drrb.autoTactic=com.clearsy.atelierb.provers.core.pp
+Picked up JAVA_TOOL_OPTIONS: -Drrb.scriptMachine=true -Drrb.autoTactic=com.clearsy.atelierb.provers.core.pp
+!SESSION 2026-12-12 10:42:43.298 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.13.1
+java.vendor=Debian
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en
+Framework arguments:  -application batch.rrb.build /workspace/scratch/4b8f8e683dc7/rrbas-proof-continuation/Generic-CleanReplay RRBAS-Dynamic
+Command-line arguments:  -data /tmp/rrbas-rodin-install/ws-clean-replay -clean -consoleLog -application batch.rrb.build /workspace/scratch/4b8f8e683dc7/rrbas-proof-continuation/Generic-CleanReplay RRBAS-Dynamic
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-12-12 10:42:45.982
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+AUTO PROFILE: com.clearsy.atelierb.provers.core.pp
+BUILD RRBAS-Dynamic [BuildCommand(org.rodinp.core.rodinbuilder)]
+PROVER CertifiedController pending=0 broken=0
+PROVER ResponsePreservingController pending=1 broken=0
+PROVER SafeReaction pending=0 broken=0
+PROVER DynamicRuleDomain pending=0 broken=0
+CASE null
+BRANCH 0 {C0=ℙ(RULE), D=ℙ(STATE), H=ℙ(RULE×RULE), InitialStates=ℙ(STATE), K=ℙ(RULE×RULE), Post=ℙ(REQ×ℙ(STATE)), Pre=ℙ(REQ×ℙ(STATE)), R0=ℙ(RULE), REQ=ℙ(REQ), RULE=ℙ(RULE), STATE=ℙ(STATE), SafeStates=ℙ(STATE), certified=ℙ(RULE), env=ℙ(STATE×STATE), guard=ℙ(RULE×STATE), priority=ℙ(RULE×ℤ), rank0=ℙ(RULE×ℤ), requirements=ℙ(REQ), rules=ℙ(RULE), s=STATE, state=STATE, step=ℙ(RULE×STATE×STATE)}[][SafeStates⊆STATE, InitialStates⊆SafeStates, InitialStates≠∅, guard∈RULE ↔ STATE, step∈RULE × STATE → STATE, env∈STATE ↔ STATE, ∀s,t·s∈SafeStates∧s ↦ t∈env⇒t∈SafeStates, C0⊆RULE, ∀r,s·r∈C0∧s∈SafeStates∧r ↦ s∈guard⇒step(r ↦ s)∈SafeStates, R0⊆C0, finite(R0), rank0∈R0 ↣ ℕ, K∈RULE ↔ RULE, K=K∼, ∀r·r∈RULE⇒r ↦ r∉K, H∈RULE ↔ RULE, ∀u·u⊆RULE∧finite(u)∧u≠∅⇒(∃r·r∈u∧H[{r}]∩u=∅), D⊆SafeStates, requirements⊆REQ, Pre∈requirements → ℙ(STATE), Post∈requirements → ℙ(STATE), (R0 × R0)∩K=∅, ∀r,q·r∈R0∧q∈R0∧r ↦ q∈H⇒rank0(r)>rank0(q), ∀s·s∈D⇒(∃r·r∈R0∧r ↦ s∈guard), ∀d,s·d∈requirements∧s∈Pre(d)∩SafeStates⇒(∃r·r∈R0∧r ↦ s∈guard∧step(r ↦ s)∈Post(d)∧(∀q·q∈R0∧q≠r∧q ↦ s∈guard⇒rank0(r)>rank0(q))), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧finite(t)⇒finite(ran(f)), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧t≠∅⇒ran(f)≠∅, ∀x·x⊆ℕ∧finite(x)∧x≠∅⇒max(x)∈x, ∀x,k·x⊆ℕ∧finite(x)∧x≠∅∧k∈x⇒k≤max(x), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧finite(t)∧t≠∅⇒(∃r·r∈t∧(∀q·q∈t∧q≠r⇒f(r)>f(q))), state∈SafeStates, certified⊆RULE, ∀r,s·r∈certified∧s∈SafeStates∧r ↦ s∈guard⇒step(r ↦ s)∈SafeStates, rules⊆certified, finite(rules), priority∈rules ↣ ℕ][(rules × rules)∩K=∅, ∀r,q·r∈rules∧q∈rules∧r ↦ q∈H⇒priority(r)>priority(q), ∀s·s∈D⇒(∃r·r∈rules∧r ↦ s∈guard), ∀d,s·d∈requirements∧s∈Pre(d)∩SafeStates⇒(∃r·r∈rules∧r ↦ s∈guard∧step(r ↦ s)∈Post(d)∧(∀q·q∈rules∧q≠r∧q ↦ s∈guard⇒priority(r)>priority(q))), s∈D∪(union(Pre[requirements])∩SafeStates)] |- ⊤
+BRANCH 1 {C0=ℙ(RULE), D=ℙ(STATE), H=ℙ(RULE×RULE), InitialStates=ℙ(STATE), K=ℙ(RULE×RULE), Post=ℙ(REQ×ℙ(STATE)), Pre=ℙ(REQ×ℙ(STATE)), R0=ℙ(RULE), REQ=ℙ(REQ), RULE=ℙ(RULE), STATE=ℙ(STATE), SafeStates=ℙ(STATE), certified=ℙ(RULE), env=ℙ(STATE×STATE), guard=ℙ(RULE×STATE), priority=ℙ(RULE×ℤ), rank0=ℙ(RULE×ℤ), requirements=ℙ(REQ), rules=ℙ(RULE), s=STATE, state=STATE, step=ℙ(RULE×STATE×STATE)}[][SafeStates⊆STATE, InitialStates⊆SafeStates, InitialStates≠∅, guard∈RULE ↔ STATE, step∈RULE × STATE → STATE, env∈STATE ↔ STATE, ∀s,t·s∈SafeStates∧s ↦ t∈env⇒t∈SafeStates, C0⊆RULE, ∀r,s·r∈C0∧s∈SafeStates∧r ↦ s∈guard⇒step(r ↦ s)∈SafeStates, R0⊆C0, finite(R0), rank0∈R0 ↣ ℕ, K∈RULE ↔ RULE, K=K∼, ∀r·r∈RULE⇒r ↦ r∉K, H∈RULE ↔ RULE, ∀u·u⊆RULE∧finite(u)∧u≠∅⇒(∃r·r∈u∧H[{r}]∩u=∅), D⊆SafeStates, requirements⊆REQ, Pre∈requirements → ℙ(STATE), Post∈requirements → ℙ(STATE), (R0 × R0)∩K=∅, ∀r,q·r∈R0∧q∈R0∧r ↦ q∈H⇒rank0(r)>rank0(q), ∀s·s∈D⇒(∃r·r∈R0∧r ↦ s∈guard), ∀d,s·d∈requirements∧s∈Pre(d)∩SafeStates⇒(∃r·r∈R0∧r ↦ s∈guard∧step(r ↦ s)∈Post(d)∧(∀q·q∈R0∧q≠r∧q ↦ s∈guard⇒rank0(r)>rank0(q))), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧finite(t)⇒finite(ran(f)), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧t≠∅⇒ran(f)≠∅, ∀x·x⊆ℕ∧finite(x)∧x≠∅⇒max(x)∈x, ∀x,k·x⊆ℕ∧finite(x)∧x≠∅∧k∈x⇒k≤max(x), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧finite(t)∧t≠∅⇒(∃r·r∈t∧(∀q·q∈t∧q≠r⇒f(r)>f(q))), state∈SafeStates, certified⊆RULE, ∀r,s·r∈certified∧s∈SafeStates∧r ↦ s∈guard⇒step(r ↦ s)∈SafeStates, rules⊆certified, finite(rules), priority∈rules ↣ ℕ][(rules × rules)∩K=∅, ∀r,q·r∈rules∧q∈rules∧r ↦ q∈H⇒priority(r)>priority(q), ∀s·s∈D⇒(∃r·r∈rules∧r ↦ s∈guard), ∀d,s·d∈requirements∧s∈Pre(d)∩SafeStates⇒(∃r·r∈rules∧r ↦ s∈guard∧step(r ↦ s)∈Post(d)∧(∀q·q∈rules∧q≠r∧q ↦ s∈guard⇒priority(r)>priority(q))), s∈D∪(union(Pre[requirements])∩SafeStates), s∈D] |- ∃r·r∈rules∧r ↦ s∈guard∧(∀q·q∈rules∧q≠r∧q ↦ s∈guard⇒priority(r)>priority(q))
+BRANCH 2 {C0=ℙ(RULE), D=ℙ(STATE), H=ℙ(RULE×RULE), InitialStates=ℙ(STATE), K=ℙ(RULE×RULE), Post=ℙ(REQ×ℙ(STATE)), Pre=ℙ(REQ×ℙ(STATE)), R0=ℙ(RULE), REQ=ℙ(REQ), RULE=ℙ(RULE), STATE=ℙ(STATE), SafeStates=ℙ(STATE), certified=ℙ(RULE), env=ℙ(STATE×STATE), guard=ℙ(RULE×STATE), priority=ℙ(RULE×ℤ), rank0=ℙ(RULE×ℤ), requirements=ℙ(REQ), rules=ℙ(RULE), s=STATE, state=STATE, step=ℙ(RULE×STATE×STATE)}[][SafeStates⊆STATE, InitialStates⊆SafeStates, InitialStates≠∅, guard∈RULE ↔ STATE, step∈RULE × STATE → STATE, env∈STATE ↔ STATE, ∀s,t·s∈SafeStates∧s ↦ t∈env⇒t∈SafeStates, C0⊆RULE, ∀r,s·r∈C0∧s∈SafeStates∧r ↦ s∈guard⇒step(r ↦ s)∈SafeStates, R0⊆C0, finite(R0), rank0∈R0 ↣ ℕ, K∈RULE ↔ RULE, K=K∼, ∀r·r∈RULE⇒r ↦ r∉K, H∈RULE ↔ RULE, ∀u·u⊆RULE∧finite(u)∧u≠∅⇒(∃r·r∈u∧H[{r}]∩u=∅), D⊆SafeStates, requirements⊆REQ, Pre∈requirements → ℙ(STATE), Post∈requirements → ℙ(STATE), (R0 × R0)∩K=∅, ∀r,q·r∈R0∧q∈R0∧r ↦ q∈H⇒rank0(r)>rank0(q), ∀s·s∈D⇒(∃r·r∈R0∧r ↦ s∈guard), ∀d,s·d∈requirements∧s∈Pre(d)∩SafeStates⇒(∃r·r∈R0∧r ↦ s∈guard∧step(r ↦ s)∈Post(d)∧(∀q·q∈R0∧q≠r∧q ↦ s∈guard⇒rank0(r)>rank0(q))), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧finite(t)⇒finite(ran(f)), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧t≠∅⇒ran(f)≠∅, ∀x·x⊆ℕ∧finite(x)∧x≠∅⇒max(x)∈x, ∀x,k·x⊆ℕ∧finite(x)∧x≠∅∧k∈x⇒k≤max(x), ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧finite(t)∧t≠∅⇒(∃r·r∈t∧(∀q·q∈t∧q≠r⇒f(r)>f(q))), state∈SafeStates, certified⊆RULE, ∀r,s·r∈certified∧s∈SafeStates∧r ↦ s∈guard⇒step(r ↦ s)∈SafeStates, rules⊆certified, finite(rules), priority∈rules ↣ ℕ][(rules × rules)∩K=∅, ∀r,q·r∈rules∧q∈rules∧r ↦ q∈H⇒priority(r)>priority(q), ∀s·s∈D⇒(∃r·r∈rules∧r ↦ s∈guard), ∀d,s·d∈requirements∧s∈Pre(d)∩SafeStates⇒(∃r·r∈rules∧r ↦ s∈guard∧step(r ↦ s)∈Post(d)∧(∀q·q∈rules∧q≠r∧q ↦ s∈guard⇒priority(r)>priority(q))), s∈D∪(union(Pre[requirements])∩SafeStates), ¬s∈D] |- ∃r·r∈rules∧r ↦ s∈guard∧(∀q·q∈rules∧q≠r∧q ↦ s∈guard⇒priority(r)>priority(q))
+INST ∀s·s∈D⇒(∃r·r∈rules∧r ↦ s∈guard) USING [s]
+RESULT null
+CUT (rules ∩ guard∼[{s}]) ≠ ∅ : null
+CUT GOAL ⊤
+CUT GOAL rules∩guard∼[{s}]≠∅
+CUT (rules ∩ guard∼[{s}]) ⊆ RULE : null
+CUT GOAL ⊤
+CUT GOAL rules∩guard∼[{s}]⊆RULE
+CUT finite((rules ∩ guard∼[{s}])) : null
+CUT GOAL ⊤
+CUT GOAL finite(rules∩guard∼[{s}])
+CUT ((rules ∩ guard∼[{s}]) ◁ priority) ∈ (rules ∩ guard∼[{s}]) ↣ ℕ : null
+CUT GOAL ⊤
+CUT GOAL (rules∩guard∼[{s}]) ◁ priority∈rules∩guard∼[{s}] ↣ ℕ
+INST ∀f,t·t⊆RULE∧f∈t ↣ ℕ∧finite(t)∧t≠∅⇒(∃r·r∈t∧(∀q·q∈t∧q≠r⇒f(r)>f(q))) USING [(rules ∩ guard∼[{s}]) ◁ priority, (rules ∩ guard∼[{s}])]
+RESULT null
+AFTER COVERAGE BRANCH
+CUT s ∈ union(Pre[requirements]) ∩ SafeStates : null
+CUT GOAL ⊤
+CUT GOAL s∈union(Pre[requirements])∩SafeStates
+CUT ∃d · d ∈ requirements ∧ s ∈ Pre(d) : null
+CUT GOAL ∀d·d∈requirements⇒d∈dom(Pre)∧Pre∈REQ ⇸ ℙ(STATE)
+CUT GOAL ∃d·d∈requirements∧s∈Pre(d)
+EXF RESPONSE null
+INST ∀d,s·d∈requirements∧s∈Pre(d)∩SafeStates⇒(∃r·r∈rules∧r ↦ s∈guard∧step(r ↦ s)∈Post(d)∧(∀q·q∈rules∧q≠r∧q ↦ s∈guard⇒priority(r)>priority(q))) USING [d, s]
+RESULT null
+CLOSED true
+COMMITTED
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-12-12 10:42:49.371
+!MESSAGE The workspace will exit with unsaved changes in this session.

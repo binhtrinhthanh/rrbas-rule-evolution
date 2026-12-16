@@ -1,0 +1,266 @@
+[
+  {
+    "rule": "AH00049",
+    "trace": "0a5ebc42-b889-453c-b598-e25a09d13a70",
+    "source_keys": [
+      "gFowvxkD Supply Fan Status",
+      "subType",
+      "8LP1XI4Q Duct Static Pressure"
+    ],
+    "source_sha256": "bf8e762d5db1b317f99842f6e17cc76feec4454bf32a2880275b6b32cda6a212"
+  },
+  {
+    "rule": "AH00049",
+    "trace": "3b4622ba-a1f9-4baa-a6b0-9f77224738d5",
+    "source_keys": [
+      "k5lFm5j7 Supply Fan Status",
+      "subType",
+      "EDg39yxK Duct Static Pressure"
+    ],
+    "source_sha256": "7ab3a517d203b182535b53760ae8bbf4d94936d4146d95841b04f18639c27f2a"
+  },
+  {
+    "rule": "AH00049",
+    "trace": "c565edc3-e455-494e-8765-6a72b2af506c",
+    "source_keys": [
+      "yIYbpH5T E1KaJsxq Supply Fan Status",
+      "subType",
+      "iT7PHaHp dFSRNtcj Duct Static Pressure"
+    ],
+    "source_sha256": "bf03642bf93ba2c5b99dc832bd46343c2410115e739c42ad4983f57f1f4b6ab0"
+  },
+  {
+    "rule": "AH00053",
+    "trace": "0a0c73ca-637d-47a6-8848-2c55e9c99b57",
+    "source_keys": [
+      "subType",
+      "s2qrclqj Supply Fan Status",
+      "r5hgyWc6 Supply Fan Current"
+    ],
+    "source_sha256": "6f6490d99ccb4acf14c95282d58a376580ef57e05122b2eae41341e1c554a670"
+  },
+  {
+    "rule": "AH00053",
+    "trace": "62b05268-bd7f-4827-9973-ab828c28185b",
+    "source_keys": [
+      "subType",
+      "50EEuIAVlG Supply Fan Status",
+      "503rZl4xVn Supply Fan Current"
+    ],
+    "source_sha256": "1fcf5a159943737b52fff7e180d2b63d86a1195c100b32bdedf37f5c0bebdebe"
+  },
+  {
+    "rule": "AH00053",
+    "trace": "c52b5124-0f2d-4b21-b141-a6b01b5a2eea",
+    "source_keys": [
+      "subType",
+      "XQfzPD4G Supply Fan Status",
+      "OTNJuJjM Supply Fan Current"
+    ],
+    "source_sha256": "62d4bdf92a8fe13b6d83a74bf6e1afca4c1e2493a57e5a9fae08ef1bc84c8952"
+  },
+  {
+    "rule": "BR00004",
+    "trace": "03b2f10a-d177-4994-b72f-8a44c363c5af",
+    "source_keys": [
+      "r6Eqg5FU OHOBOILEUbh9gevN Run Status",
+      "EO1kNpO1 OHOBOILEF8Cspcod Supply Temperature",
+      "pRuXCadc OHOBOILEGti6uoXA Return Temperature"
+    ],
+    "source_sha256": "f37b9e1f8b951f174ff6cdf6720557893f1731d98c6d59e99fb74fa32b4b4893"
+  },
+  {
+    "rule": "BR00004",
+    "trace": "78d31da1-ae3b-4bdd-9f07-c366e297b68c",
+    "source_keys": [
+      "vfG21yyb OHOBOILEoTOAsA39 Run Status",
+      "DhYF9jNZ OHOBOILEnTMFsTUu Supply Temperature",
+      "jNQHjdhk OHOBOILEeanuDxwp Return Temperature"
+    ],
+    "source_sha256": "74d53faa95ab409f8bde27ac85676cca5925065be303759f9d93d4542d15d342"
+  },
+  {
+    "rule": "BR00004",
+    "trace": "aea277f0-f5f8-407c-8836-47f1d103d144",
+    "source_keys": [
+      "jiWI2NXF OHOBOILE8rnisfEt Run Status",
+      "Nexo0RzG OHOBOILEZY6FntLx Supply Temperature",
+      "b9nAVkCZ OHOBOILEzyFWG736 Return Temperature"
+    ],
+    "source_sha256": "3eeaccc2203f3bde0bc95ee4adedef8dcbe1856ece22e52dbb30a68dfd46e84d"
+  },
+  {
+    "rule": "BR00005",
+    "trace": "7540c5e7-1e4a-4d87-999a-0189806f5343",
+    "source_keys": [
+      "Ps7BKZyy Run Status",
+      "6cNPu7hZ Conductivity"
+    ],
+    "source_sha256": "8f19bd13d48d621bd7b5a4047a31cc9f03243a7b646532ba00d9dcfd8c2e513c"
+  },
+  {
+    "rule": "BR00005",
+    "trace": "91f58725-149b-404b-86d8-1bfbda7394c0",
+    "source_keys": [
+      "A0vWwLTb5ltlr Run Status",
+      "WiMH44TQ Conductivity"
+    ],
+    "source_sha256": "20475fc68bd067fc60cbcb1afb0e756c13c1510b89ab049a3bb5682e9329b3f9"
+  },
+  {
+    "rule": "BR00005",
+    "trace": "c68dbc7c-c9a8-49d4-a52e-d333ffee3913",
+    "source_keys": [
+      "AbQRSKsT Run Status",
+      "KKNtCZID Conductivity"
+    ],
+    "source_sha256": "1a399dc354690c6b10039a141afd6aba61e50e4fe6d812580644b9ce349f68da"
+  },
+  {
+    "rule": "CC00003",
+    "trace": "00c35e52-3bd8-4d2b-9be3-fbc0a76519a0",
+    "source_keys": [
+      null,
+      "KEtlxCoM y2RmEvMI5cFxxXFNI_L_EBd42yDpCF Return Air Temperature",
+      "oyqcqgjb LyR3VFhz5bR1Q9NIV_L_EBC4FWSh2q Supply Air Temperature"
+    ],
+    "source_sha256": "ca71730593be1fcd1274e835f858c0fb97ca4776b4ada0845e7eb5421c42faeb"
+  },
+  {
+    "rule": "CC00003",
+    "trace": "676a5dd8-43f3-4ebb-9e1f-bb67377abdf7",
+    "source_keys": [
+      null,
+      "B7jkaOlZZ2 FCU 1-58 Return Air Temperature",
+      "B7zW61L0sH FCU 1-58 Supply Air Temperature"
+    ],
+    "source_sha256": "3335d6e6b9a9b9f404628df3fa80385e8f6f76c5552522b9d4acba7075f08a1a"
+  },
+  {
+    "rule": "CC00003",
+    "trace": "f1260311-95d2-48fb-9afe-bc5abf805375",
+    "source_keys": [
+      "Z5tmfVyn RcT9HRWPh6Dzfcza9_L_AD56 Run Status",
+      "6qkp8AcT r2o9ztRR0xPCxRxc9_L_AD56 Return Air Temperature",
+      "wQnrPhC6 JyyhHIy7UmlnO9XX9_L_AD56 Supply Air Temperature"
+    ],
+    "source_sha256": "c24fa74854b610cbb23deacc1171e30eb452155d3a8991d7385790b91cada597"
+  },
+  {
+    "rule": "CC00010",
+    "trace": "0b3fc200-aacf-498b-a3dc-2e4a6b40562a",
+    "source_keys": [
+      null,
+      "B7vP7kkH7H FCU 1-56 Setpoint Temperature",
+      "B77b4GZ7EX FCU 1-56 Supply Air Temperature"
+    ],
+    "source_sha256": "cd3a4e62548e06e19d1a7e34772687757fd47c5dd83f759c4241dc8966498e41"
+  },
+  {
+    "rule": "CC00010",
+    "trace": "5197e484-773e-4644-b766-8308e3814203",
+    "source_keys": [
+      null,
+      "pgC4cQan Setpoint Temperature",
+      "7BKfDk6w Supply Air Temperature"
+    ],
+    "source_sha256": "6d8fcbc2cfc33bbe9c2d5d82c2ae280edd5cbf16d9b308eba89ee8bdf54c1476"
+  },
+  {
+    "rule": "CC00010",
+    "trace": "b61475ee-a296-4638-8f65-c9c894decc31",
+    "source_keys": [
+      null,
+      "B0kT4GZDxY FCU 2-gnlFCKnc  Setpoint Temperature",
+      "B0rmj3lO5y FCU 2-x9GDUuHl  Supply Air Temperature"
+    ],
+    "source_sha256": "6d7eb282c535e53584607795af940aec1c5008d4afed1e08672956b39f0838ee"
+  },
+  {
+    "rule": "CC00011",
+    "trace": "20669373-4f58-46e5-a7d1-95735c80cdf5",
+    "source_keys": [
+      null,
+      "1FFQhd9G Setpoint Temperature",
+      "TKryYTdZ Supply Air Temperature"
+    ],
+    "source_sha256": "9518f050bbc437b7d1825e8ea3abc89a7c7f959ec279862a5092f26c313fa2cd"
+  },
+  {
+    "rule": "CC00011",
+    "trace": "24a3c13d-63dc-4c7c-a76c-fa9ed04e991b",
+    "source_keys": [
+      "B7oS6aPdEL FCU 1-34 Run Status",
+      "B7ucyStj0E FCU 1-34 Setpoint Temperature",
+      "B7POXmgVT1 FCU 1-34 Supply Air Temperature"
+    ],
+    "source_sha256": "d708f0a57b00214e5e3abad87a71509adeef0defc2fac9307de5d575127db4c3"
+  },
+  {
+    "rule": "CC00011",
+    "trace": "358743ce-46e8-4164-b51c-831ea537fec9",
+    "source_keys": [
+      null,
+      "B7X7NutdCl FCU 1-31 Setpoint Temperature",
+      "B7aFN3qnEX FCU 1-31 Supply Air Temperature"
+    ],
+    "source_sha256": "c826c105d5d24bedb23fba8b0f073c2efedeae2a48c6ca6d8d4dc18ee71cb9bc"
+  },
+  {
+    "rule": "CR00011",
+    "trace": "69b1f5f9-9242-4045-a181-6618c16e303c",
+    "source_keys": [
+      "B0Qk7Get4f 1zqAldCd Run Status",
+      "B0eCsXgCi5 jvrMl5e5 Power Input"
+    ],
+    "source_sha256": "f8e7eef5554db56578b926cf02f5e40a2b89d352ba0b1edb01a4ed067dc5da99"
+  },
+  {
+    "rule": "CR00011",
+    "trace": "6cbd6b90-8cb4-4cf9-a9ee-42f4dc24d32f",
+    "source_keys": [
+      "ePq5AzXI Eyr51SJN Run Status",
+      "pYwSORga RehiZThR Power Input"
+    ],
+    "source_sha256": "16024675d23985781f5d16e6b2fde5a48dec3be3265883a38a198500f2e9c621"
+  },
+  {
+    "rule": "CR00011",
+    "trace": "f4f0c321-1e9f-46ee-8f73-23367163ad4e",
+    "source_keys": [
+      "B0EfLANCv2 gJRbOniF Run Status",
+      "B0VZ3BJ6cA cipWiWnPQkdJ0i Power Input"
+    ],
+    "source_sha256": "308e15e5746346652bb8f6ad4ca904ac871e10c2bce1320d388256cabe8d10cd"
+  },
+  {
+    "rule": "CT00001",
+    "trace": "08ac079c-3a9f-402f-b64c-c2ffa85528bb",
+    "source_keys": [
+      "H08N77Up eUOtEsvq Condenser Water Pressure Difference",
+      "BpQXX2RO wjKDMz4L Condenser Water Pressure Difference Setpoint",
+      "1d82f835-31f2c7f1 Outdoor Air Temperature"
+    ],
+    "source_sha256": "dd61ced3b56787d1e983930ad21ae88b0fc8bae279761a0f02f38575d8e7f7cc"
+  },
+  {
+    "rule": "CT00001",
+    "trace": "69cd0d9d-414e-488d-a5e7-87d4aae35e17",
+    "source_keys": [
+      "6s5SonQZ V6NCoFy9 Condenser Water Pressure Difference",
+      "M3w4gN3F Z79WkxBq Condenser Water Pressure Difference Setpoint",
+      "1d82f835-31f2c7f1 Outdoor Air Temperature"
+    ],
+    "source_sha256": "d7018c8684885b5ecaf5ac65f2734a461666ab6320b6311ab69d62f81f68d703"
+  },
+  {
+    "rule": "CT00001",
+    "trace": "6bcbb593-915e-41e7-9e7b-24b85b044575",
+    "source_keys": [
+      "4w7tgUpw3RijMw zgatFLjh Condenser Water Pressure Difference",
+      "rj017vOs ZIt7bUd4 Condenser Water Pressure Difference Setpoint",
+      "1d82f835-31f2c7f1 Outdoor Air Temperature"
+    ],
+    "source_sha256": "a1fbe47e13ef07fcd604ebf8ad8e5e7d8c7b38e1f00948f318988711160ac70a"
+  }
+]

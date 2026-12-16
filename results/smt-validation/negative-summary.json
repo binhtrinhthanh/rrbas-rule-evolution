@@ -1,0 +1,13 @@
+{
+  "total": 224,
+  "detected": 224,
+  "by_omission": {
+    "membership": 32,
+    "injectivity": 32,
+    "incompatibility": 32,
+    "precedence": 32,
+    "coverage": 32,
+    "response": 32,
+    "local_safety_certification": 32
+  }
+}

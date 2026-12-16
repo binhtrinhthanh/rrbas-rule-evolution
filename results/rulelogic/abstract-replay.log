@@ -1,0 +1,261 @@
+{
+  "abstract_states": 54,
+  "observed_signatures": 49,
+  "unobserved_signatures": 5,
+  "candidate_rules": 90,
+  "safe_candidates": 81,
+  "frames": 5045,
+  "proposals": 4800,
+  "mismatches": 0,
+  "stats": {
+    "remove": 793,
+    "remove_accepted": 9,
+    "accepted_replay_checks": 4767525,
+    "accepted_changed_configuration": 854,
+    "accepted_alert_change": 120,
+    "composite": 831,
+    "composite_accepted": 303,
+    "add": 813,
+    "add_accepted": 207,
+    "replace": 723,
+    "replace_accepted": 93,
+    "reorder": 798,
+    "reorder_accepted": 333,
+    "certify": 842,
+    "certify_accepted": 603
+  },
+  "distinct_accepted_configurations": 825,
+  "max_alert_difference": 191,
+  "baseline_labels": {
+    "tp": 1887,
+    "fp": 819,
+    "fn": 436,
+    "tn": 1903
+  },
+  "final_labels": [
+    {
+      "seed": 0,
+      "tp": 1911,
+      "fp": 834,
+      "fn": 412,
+      "tn": 1888
+    },
+    {
+      "seed": 1,
+      "tp": 1976,
+      "fp": 939,
+      "fn": 347,
+      "tn": 1783
+    },
+    {
+      "seed": 2,
+      "tp": 1905,
+      "fp": 827,
+      "fn": 418,
+      "tn": 1895
+    },
+    {
+      "seed": 3,
+      "tp": 2039,
+      "fp": 1066,
+      "fn": 284,
+      "tn": 1656
+    },
+    {
+      "seed": 4,
+      "tp": 1983,
+      "fp": 981,
+      "fn": 340,
+      "tn": 1741
+    },
+    {
+      "seed": 5,
+      "tp": 2007,
+      "fp": 1049,
+      "fn": 316,
+      "tn": 1673
+    },
+    {
+      "seed": 6,
+      "tp": 1893,
+      "fp": 821,
+      "fn": 430,
+      "tn": 1901
+    },
+    {
+      "seed": 7,
+      "tp": 1929,
+      "fp": 848,
+      "fn": 394,
+      "tn": 1874
+    },
+    {
+      "seed": 8,
+      "tp": 1925,
+      "fp": 837,
+      "fn": 398,
+      "tn": 1885
+    },
+    {
+      "seed": 9,
+      "tp": 1911,
+      "fp": 861,
+      "fn": 412,
+      "tn": 1861
+    },
+    {
+      "seed": 10,
+      "tp": 1905,
+      "fp": 861,
+      "fn": 418,
+      "tn": 1861
+    },
+    {
+      "seed": 11,
+      "tp": 1910,
+      "fp": 835,
+      "fn": 413,
+      "tn": 1887
+    },
+    {
+      "seed": 12,
+      "tp": 1902,
+      "fp": 826,
+      "fn": 421,
+      "tn": 1896
+    },
+    {
+      "seed": 13,
+      "tp": 1905,
+      "fp": 861,
+      "fn": 418,
+      "tn": 1861
+    },
+    {
+      "seed": 14,
+      "tp": 1930,
+      "fp": 871,
+      "fn": 393,
+      "tn": 1851
+    },
+    {
+      "seed": 15,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 16,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 17,
+      "tp": 1903,
+      "fp": 837,
+      "fn": 420,
+      "tn": 1885
+    },
+    {
+      "seed": 18,
+      "tp": 1925,
+      "fp": 837,
+      "fn": 398,
+      "tn": 1885
+    },
+    {
+      "seed": 19,
+      "tp": 1925,
+      "fp": 837,
+      "fn": 398,
+      "tn": 1885
+    },
+    {
+      "seed": 20,
+      "tp": 1941,
+      "fp": 950,
+      "fn": 382,
+      "tn": 1772
+    },
+    {
+      "seed": 21,
+      "tp": 1910,
+      "fp": 835,
+      "fn": 413,
+      "tn": 1887
+    },
+    {
+      "seed": 22,
+      "tp": 1918,
+      "fp": 844,
+      "fn": 405,
+      "tn": 1878
+    },
+    {
+      "seed": 23,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 24,
+      "tp": 1934,
+      "fp": 877,
+      "fn": 389,
+      "tn": 1845
+    },
+    {
+      "seed": 25,
+      "tp": 1961,
+      "fp": 942,
+      "fn": 362,
+      "tn": 1780
+    },
+    {
+      "seed": 26,
+      "tp": 1910,
+      "fp": 835,
+      "fn": 413,
+      "tn": 1887
+    },
+    {
+      "seed": 27,
+      "tp": 1905,
+      "fp": 845,
+      "fn": 418,
+      "tn": 1877
+    },
+    {
+      "seed": 28,
+      "tp": 1946,
+      "fp": 932,
+      "fn": 377,
+      "tn": 1790
+    },
+    {
+      "seed": 29,
+      "tp": 1943,
+      "fp": 839,
+      "fn": 380,
+      "tn": 1883
+    },
+    {
+      "seed": 30,
+      "tp": 1905,
+      "fp": 861,
+      "fn": 418,
+      "tn": 1861
+    },
+    {
+      "seed": 31,
+      "tp": 1941,
+      "fp": 903,
+      "fn": 382,
+      "tn": 1819
+    }
+  ]
+}

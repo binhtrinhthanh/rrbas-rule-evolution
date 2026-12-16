@@ -1,0 +1,422 @@
+{
+  "input_frames": 22,
+  "excluded_frames": [
+    15,
+    16
+  ],
+  "states": 396,
+  "safe_states": 144,
+  "coverage_states": 110,
+  "settled_safe_states": 34,
+  "environment_edges": 8712,
+  "safe_origin_environment_edges": 3168,
+  "rule_count": 12,
+  "initial_certified": 6,
+  "semantically_safe_rules": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+  ],
+  "unsafe_rules": [
+    10
+  ],
+  "rule_ids": {
+    "off": 1,
+    "idle": 2,
+    "stop": 3,
+    "kvo": 4,
+    "normal": 5,
+    "alternate": 6,
+    "normal-low": 7,
+    "hold-normal": 8,
+    "combined-normal": 9,
+    "unsafe-idle": 10,
+    "alternate-low": 11,
+    "combined-low": 12
+  },
+  "certification_checks": 170,
+  "priority_changed_states": 5,
+  "priority_changed_frames": [
+    19
+  ],
+  "cases": [
+    {
+      "name": "initial",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rank": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "name": "uncertified normal variant",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "outcome": "certification-or-priority"
+    },
+    {
+      "name": "newly certified overlapping variant",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "name": "reorder two safe overlapping rules",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 7,
+        "6": 6,
+        "7": 5
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "name": "hold rule outranks required response",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "rank": {
+        "1": 1,
+        "2": 2,
+        "3": 11,
+        "4": 10,
+        "5": 5,
+        "6": 6,
+        "8": 8
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "outcome": "response"
+    },
+    {
+      "name": "hold rule below normal rules",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "rank": {
+        "1": 8,
+        "2": 2,
+        "3": 11,
+        "4": 10,
+        "5": 5,
+        "6": 6,
+        "8": 1
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "name": "delete normal branch first",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "rank": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "6": 6
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "outcome": "coverage"
+    },
+    {
+      "name": "add merged rule first",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "rank": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "9": 9
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "outcome": "structure"
+    },
+    {
+      "name": "atomic merge",
+      "active": [
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      "rank": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "9": 9
+      },
+      "certified": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "outcome": "accepted"
+    }
+  ]
+}
+GPCA 3200 {('certify', False): 740, ('update', False): 1385, ('certify', True): 60, ('update', True): 1015}
+synthetic-8x16 400 {('certify', True): 44, ('update', False): 170, ('certify', False): 56, ('update', True): 130}
+synthetic-32x16 400 {('certify', True): 52, ('update', False): 160, ('certify', False): 48, ('update', True): 140}
+{
+  "z3": "4.13.3.0",
+  "total": 4000,
+  "mismatches": 0,
+  "setup_ns": {
+    "GPCA": 8232575,
+    "synthetic-8x16": 5745727,
+    "synthetic-32x16": 7645500
+  },
+  "summary": [
+    {
+      "instance": "GPCA",
+      "operation": "certify",
+      "n": 800,
+      "accepted": 60,
+      "z3_median_us": 221.463,
+      "z3_p95_us": 361.646,
+      "proposed_median_us": 85.396,
+      "proposed_p95_us": 221.188
+    },
+    {
+      "instance": "GPCA",
+      "operation": "update",
+      "n": 2400,
+      "accepted": 1015,
+      "z3_median_us": 1414.539,
+      "z3_p95_us": 2037.427,
+      "proposed_median_us": 10.375499999999999,
+      "proposed_p95_us": 16.775
+    },
+    {
+      "instance": "synthetic-32x16",
+      "operation": "certify",
+      "n": 100,
+      "accepted": 52,
+      "z3_median_us": 45.798,
+      "z3_p95_us": 136.252,
+      "proposed_median_us": 2.589,
+      "proposed_p95_us": 6.119
+    },
+    {
+      "instance": "synthetic-32x16",
+      "operation": "update",
+      "n": 300,
+      "accepted": 140,
+      "z3_median_us": 2852.674,
+      "z3_p95_us": 3389.368,
+      "proposed_median_us": 19.1585,
+      "proposed_p95_us": 33.89
+    },
+    {
+      "instance": "synthetic-8x16",
+      "operation": "certify",
+      "n": 100,
+      "accepted": 44,
+      "z3_median_us": 41.0515,
+      "z3_p95_us": 133.217,
+      "proposed_median_us": 2.2984999999999998,
+      "proposed_p95_us": 4.316
+    },
+    {
+      "instance": "synthetic-8x16",
+      "operation": "update",
+      "n": 300,
+      "accepted": 130,
+      "z3_median_us": 809.108,
+      "z3_p95_us": 1071.376,
+      "proposed_median_us": 10.811,
+      "proposed_p95_us": 18.497
+    }
+  ]
+}

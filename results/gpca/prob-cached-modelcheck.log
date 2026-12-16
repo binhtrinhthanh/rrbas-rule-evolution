@@ -1,0 +1,16 @@
+% unused_constants(7,[FRAME,OUT,frameOf,outOf,pending,structural,valid])
+% Runtime for SOLUTION for SETUP_CONSTANTS: 214 ms (walltime: 229 ms)
+% Runtime to FINALISE SETUP_CONSTANTS: 0 ms (walltime: 1 ms)
+
+ALL OPERATIONS COVERED
+
+* 25 states checked (9.0% of total 279), 644 transitions, 187.578 MB
+* currently checking 0.34 states/sec, adding 3.88 new states/sec
+* walltime 1.2 minutes, percentage of checked states decreasing from 50.0%
+% Model checking finished, all open states visited
+Model checking time: 74260 ms (75093 ms walltime)
+States analysed: 12737
+Transitions fired: 371458
+No counter example found. ALL states visited.
+
+

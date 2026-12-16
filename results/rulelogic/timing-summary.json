@@ -1,0 +1,10 @@
+{
+  "abstract_update_median_us": {
+    "incremental": 13.259,
+    "z3": 2208.314
+  },
+  "first_run_update_median_us": {
+    "incremental": 13.39,
+    "z3": 2274.2115
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "source_commit": "c6da0367df6cc5d2d51e6a37a0ea28c429521020",
+  "source_rules": 58,
+  "source_traces": 120,
+  "selected_rules": 9,
+  "selected_traces": 27,
+  "frames": 5045,
+  "unknown": 652,
+  "instant_evidence": 3472,
+  "mandatory_alert": 2706,
+  "annotation_positive": 2323,
+  "candidate_rules": 90,
+  "initial_active": 27,
+  "safe_candidates": 81,
+  "proposals": 1600,
+  "mismatches": 0,
+  "stats": {
+    "proposed_behavior_change": 930,
+    "replace": 290,
+    "replace_accepted": 28,
+    "remove": 269,
+    "remove_accepted": 32,
+    "add": 274,
+    "add_accepted": 73,
+    "certify": 272,
+    "certify_accepted": 207,
+    "accepted_behavior_change": 25,
+    "accepted_alert_change": 25,
+    "reorder": 261,
+    "reorder_accepted": 94,
+    "composite": 234,
+    "composite_accepted": 78
+  },
+  "distinct_accepted_configurations": 282,
+  "baseline_labels": {
+    "tp": 1887,
+    "fp": 819,
+    "fn": 436,
+    "tn": 1903
+  },
+  "final_labels": [
+    {
+      "seed": 0,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 1,
+      "tp": 1903,
+      "fp": 837,
+      "fn": 420,
+      "tn": 1885
+    },
+    {
+      "seed": 2,
+      "tp": 1914,
+      "fp": 832,
+      "fn": 409,
+      "tn": 1890
+    },
+    {
+      "seed": 3,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 4,
+      "tp": 1910,
+      "fp": 835,
+      "fn": 413,
+      "tn": 1887
+    },
+    {
+      "seed": 5,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 6,
+      "tp": 1902,
+      "fp": 826,
+      "fn": 421,
+      "tn": 1896
+    },
+    {
+      "seed": 7,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 8,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 9,
+      "tp": 1925,
+      "fp": 837,
+      "fn": 398,
+      "tn": 1885
+    },
+    {
+      "seed": 10,
+      "tp": 1949,
+      "fp": 852,
+      "fn": 374,
+      "tn": 1870
+    },
+    {
+      "seed": 11,
+      "tp": 1929,
+      "fp": 851,
+      "fn": 394,
+      "tn": 1871
+    },
+    {
+      "seed": 12,
+      "tp": 1887,
+      "fp": 819,
+      "fn": 436,
+      "tn": 1903
+    },
+    {
+      "seed": 13,
+      "tp": 1905,
+      "fp": 845,
+      "fn": 418,
+      "tn": 1877
+    },
+    {
+      "seed": 14,
+      "tp": 1920,
+      "fp": 868,
+      "fn": 403,
+      "tn": 1854
+    },
+    {
+      "seed": 15,
+      "tp": 1911,
+      "fp": 825,
+      "fn": 412,
+      "tn": 1897
+    }
+  ],
+  "timings": {
+    "certify": {
+      "incremental_ns_median_us": 2.249,
+      "z3_ns_median_us": 44.1455
+    },
+    "updates": {
+      "incremental_ns_median_us": 14.0705,
+      "z3_ns_median_us": 3559.645
+    }
+  }
+}

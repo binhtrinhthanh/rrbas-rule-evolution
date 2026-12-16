@@ -1,0 +1,62 @@
+[
+  {
+    "instance": "GPCA",
+    "kind": "eligible",
+    "total": 681,
+    "accepted": 60,
+    "proposed_median_us": 86.468,
+    "proposed_p95_us": 236.75,
+    "z3_median_us": 225.864,
+    "z3_p95_us": 372.721
+  },
+  {
+    "instance": "GPCA",
+    "kind": "invalid-request",
+    "total": 119,
+    "accepted": 0,
+    "proposed_median_us": 0.861,
+    "proposed_p95_us": 1.302,
+    "z3_median_us": 0.631,
+    "z3_p95_us": 1.012
+  },
+  {
+    "instance": "synthetic-8x16",
+    "kind": "eligible",
+    "total": 88,
+    "accepted": 44,
+    "proposed_median_us": 2.5685000000000002,
+    "proposed_p95_us": 4.316,
+    "z3_median_us": 73.7795,
+    "z3_p95_us": 133.217
+  },
+  {
+    "instance": "synthetic-8x16",
+    "kind": "invalid-request",
+    "total": 12,
+    "accepted": 0,
+    "proposed_median_us": 0.711,
+    "proposed_p95_us": 0.921,
+    "z3_median_us": 0.411,
+    "z3_p95_us": 0.521
+  },
+  {
+    "instance": "synthetic-32x16",
+    "kind": "eligible",
+    "total": 88,
+    "accepted": 52,
+    "proposed_median_us": 2.734,
+    "proposed_p95_us": 6.119,
+    "z3_median_us": 47.710499999999996,
+    "z3_p95_us": 133.337
+  },
+  {
+    "instance": "synthetic-32x16",
+    "kind": "invalid-request",
+    "total": 12,
+    "accepted": 0,
+    "proposed_median_us": 0.8160000000000001,
+    "proposed_p95_us": 1.252,
+    "z3_median_us": 0.521,
+    "z3_p95_us": 0.751
+  }
+]
