@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" version="5">
+  <org.eventb.core.refinesMachine name="n0" org.eventb.core.target="SafeReaction" />
+  <org.eventb.core.seesContext name="n1" org.eventb.core.target="DynamicRuleDomain" />
+  <org.eventb.core.variable name="n2" org.eventb.core.identifier="state" />
+  <org.eventb.core.variable name="n3" org.eventb.core.identifier="certified" />
+  <org.eventb.core.variable name="n4" org.eventb.core.identifier="rules" />
+  <org.eventb.core.variable name="n5" org.eventb.core.identifier="priority" />
+  <org.eventb.core.invariant name="n6" org.eventb.core.label="certified_type" org.eventb.core.predicate="certified ⊆ RULE" />
+  <org.eventb.core.invariant name="n7" org.eventb.core.label="certificate_soundness" org.eventb.core.predicate="∀r,s · r ∈ certified ∧ s ∈ SafeStates ∧ r ↦ s ∈ guard ⇒ step(r ↦ s) ∈ SafeStates" />
+  <org.eventb.core.invariant name="n8" org.eventb.core.label="active_certified" org.eventb.core.predicate="rules ⊆ certified" />
+  <org.eventb.core.invariant name="n9" org.eventb.core.label="active_finite" org.eventb.core.predicate="finite(rules)" />
+  <org.eventb.core.invariant name="n10" org.eventb.core.label="priority_type" org.eventb.core.predicate="priority ∈ rules ↣ ℕ" />
+  <org.eventb.core.event name="n11" org.eventb.core.label="INITIALISATION" org.eventb.core.convergence="0" org.eventb.core.extended="false">
+    <org.eventb.core.action name="n0" org.eventb.core.label="initial_state" org.eventb.core.assignment="state :∈ InitialStates" />
+    <org.eventb.core.action name="n1" org.eventb.core.label="init_cert" org.eventb.core.assignment="certified ≔ C0" />
+    <org.eventb.core.action name="n2" org.eventb.core.label="init_rules" org.eventb.core.assignment="rules ≔ R0" />
+    <org.eventb.core.action name="n3" org.eventb.core.label="init_priority" org.eventb.core.assignment="priority ≔ rank0" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n12" org.eventb.core.label="React" org.eventb.core.convergence="0" org.eventb.core.extended="false">
+    <org.eventb.core.refinesEvent name="n0" org.eventb.core.target="React" />
+    <org.eventb.core.parameter name="n1" org.eventb.core.identifier="next" />
+    <org.eventb.core.parameter name="n2" org.eventb.core.identifier="r" />
+    <org.eventb.core.guard name="n3" org.eventb.core.label="active" org.eventb.core.predicate="r ∈ rules" />
+    <org.eventb.core.guard name="n4" org.eventb.core.label="enabled" org.eventb.core.predicate="r ↦ state ∈ guard" />
+    <org.eventb.core.guard name="n5" org.eventb.core.label="maximal" org.eventb.core.predicate="∀q · q ∈ rules ∧ q ≠ r ∧ q ↦ state ∈ guard ⇒ priority(r) &gt; priority(q)" />
+    <org.eventb.core.guard name="n6" org.eventb.core.label="compute" org.eventb.core.predicate="next = step(r ↦ state)" />
+    <org.eventb.core.action name="n7" org.eventb.core.label="react" org.eventb.core.assignment="state ≔ next" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n13" org.eventb.core.label="Environment" org.eventb.core.convergence="0" org.eventb.core.extended="true">
+    <org.eventb.core.refinesEvent name="n0" org.eventb.core.target="Environment" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n14" org.eventb.core.label="Certify" org.eventb.core.convergence="0" org.eventb.core.extended="false">
+    <org.eventb.core.refinesEvent name="n0" org.eventb.core.target="Certify" />
+    <org.eventb.core.parameter name="n1" org.eventb.core.identifier="newRules" />
+    <org.eventb.core.guard name="n2" org.eventb.core.label="new_rules" org.eventb.core.predicate="newRules ⊆ RULE ∖ certified" />
+    <org.eventb.core.guard name="n3" org.eventb.core.label="nonempty" org.eventb.core.predicate="newRules ≠ ∅" />
+    <org.eventb.core.guard name="n4" org.eventb.core.label="new_rule_safety" org.eventb.core.predicate="∀r,s · r ∈ newRules ∧ s ∈ SafeStates ∧ r ↦ s ∈ guard ⇒ step(r ↦ s) ∈ SafeStates" />
+    <org.eventb.core.action name="n5" org.eventb.core.label="extend" org.eventb.core.assignment="certified ≔ certified ∪ newRules" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n15" org.eventb.core.label="UpdateRules" org.eventb.core.convergence="0" org.eventb.core.extended="false">
+    <org.eventb.core.refinesEvent name="n0" org.eventb.core.target="UpdateRules" />
+    <org.eventb.core.parameter name="n1" org.eventb.core.identifier="cand" />
+    <org.eventb.core.parameter name="n2" org.eventb.core.identifier="rank" />
+    <org.eventb.core.guard name="n3" org.eventb.core.label="certified_candidate" org.eventb.core.predicate="cand ⊆ certified" />
+    <org.eventb.core.guard name="n4" org.eventb.core.label="finite_candidate" org.eventb.core.predicate="finite(cand)" />
+    <org.eventb.core.guard name="n5" org.eventb.core.label="rank_type" org.eventb.core.predicate="rank ∈ cand ↣ ℕ" />
+    <org.eventb.core.action name="n6" org.eventb.core.label="set_rules" org.eventb.core.assignment="rules ≔ cand" />
+    <org.eventb.core.action name="n7" org.eventb.core.label="set_priority" org.eventb.core.assignment="priority ≔ rank" />
+  </org.eventb.core.event>
+</org.eventb.core.machineFile>

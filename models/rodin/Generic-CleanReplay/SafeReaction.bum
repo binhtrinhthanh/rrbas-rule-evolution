@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" version="5">
+  <org.eventb.core.seesContext name="n0" org.eventb.core.target="DynamicRuleDomain" />
+  <org.eventb.core.variable name="n1" org.eventb.core.identifier="state" />
+  <org.eventb.core.invariant name="n2" org.eventb.core.label="state_safe" org.eventb.core.predicate="state ∈ SafeStates" />
+  <org.eventb.core.event name="n3" org.eventb.core.label="INITIALISATION" org.eventb.core.convergence="0" org.eventb.core.extended="false">
+    <org.eventb.core.action name="n0" org.eventb.core.label="initial_state" org.eventb.core.assignment="state :∈ InitialStates" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n4" org.eventb.core.label="React" org.eventb.core.convergence="0" org.eventb.core.extended="false">
+    <org.eventb.core.parameter name="n0" org.eventb.core.identifier="next" />
+    <org.eventb.core.guard name="n1" org.eventb.core.label="safe_next" org.eventb.core.predicate="next ∈ SafeStates" />
+    <org.eventb.core.action name="n2" org.eventb.core.label="react" org.eventb.core.assignment="state ≔ next" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n5" org.eventb.core.label="Environment" org.eventb.core.convergence="0" org.eventb.core.extended="false">
+    <org.eventb.core.parameter name="n0" org.eventb.core.identifier="next" />
+    <org.eventb.core.guard name="n1" org.eventb.core.label="env_next" org.eventb.core.predicate="state ↦ next ∈ env" />
+    <org.eventb.core.action name="n2" org.eventb.core.label="observe" org.eventb.core.assignment="state ≔ next" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n6" org.eventb.core.label="Certify" org.eventb.core.convergence="0" org.eventb.core.extended="false" />
+  <org.eventb.core.event name="n7" org.eventb.core.label="UpdateRules" org.eventb.core.convergence="0" org.eventb.core.extended="false" />
+</org.eventb.core.machineFile>

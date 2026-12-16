@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.poFile org.eventb.core.poStamp="0">
+    <org.eventb.core.poPredicateSet name="CTXHYP" org.eventb.core.poStamp="0">
+        <org.eventb.core.poIdentifier name="STATE" org.eventb.core.type="ℙ(STATE)"/>
+        <org.eventb.core.poIdentifier name="REQ" org.eventb.core.type="ℙ(REQ)"/>
+        <org.eventb.core.poIdentifier name="RULE" org.eventb.core.type="ℙ(RULE)"/>
+        <org.eventb.core.poIdentifier name="InitialStates" org.eventb.core.type="ℙ(STATE)"/>
+        <org.eventb.core.poIdentifier name="D" org.eventb.core.type="ℙ(STATE)"/>
+        <org.eventb.core.poIdentifier name="H" org.eventb.core.type="ℙ(RULE×RULE)"/>
+        <org.eventb.core.poIdentifier name="K" org.eventb.core.type="ℙ(RULE×RULE)"/>
+        <org.eventb.core.poIdentifier name="C0" org.eventb.core.type="ℙ(RULE)"/>
+        <org.eventb.core.poIdentifier name="SafeStates" org.eventb.core.type="ℙ(STATE)"/>
+        <org.eventb.core.poIdentifier name="env" org.eventb.core.type="ℙ(STATE×STATE)"/>
+        <org.eventb.core.poIdentifier name="R0" org.eventb.core.type="ℙ(RULE)"/>
+        <org.eventb.core.poIdentifier name="Pre" org.eventb.core.type="ℙ(REQ×ℙ(STATE))"/>
+        <org.eventb.core.poIdentifier name="guard" org.eventb.core.type="ℙ(RULE×STATE)"/>
+        <org.eventb.core.poIdentifier name="requirements" org.eventb.core.type="ℙ(REQ)"/>
+        <org.eventb.core.poIdentifier name="Post" org.eventb.core.type="ℙ(REQ×ℙ(STATE))"/>
+        <org.eventb.core.poIdentifier name="step" org.eventb.core.type="ℙ(RULE×STATE×STATE)"/>
+        <org.eventb.core.poIdentifier name="rank0" org.eventb.core.type="ℙ(RULE×ℤ)"/>
+        <org.eventb.core.poPredicate name="InitialStatet" org.eventb.core.predicate="SafeStates⊆STATE" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n17"/>
+        <org.eventb.core.poPredicate name="InitialStateu" org.eventb.core.predicate="InitialStates⊆SafeStates" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n18"/>
+        <org.eventb.core.poPredicate name="InitialStatev" org.eventb.core.predicate="InitialStates≠(∅ ⦂ ℙ(STATE))" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n19"/>
+        <org.eventb.core.poPredicate name="InitialStatew" org.eventb.core.predicate="guard∈RULE ↔ STATE" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n20"/>
+        <org.eventb.core.poPredicate name="InitialStatex" org.eventb.core.predicate="step∈RULE × STATE → STATE" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n21"/>
+        <org.eventb.core.poPredicate name="InitialStatey" org.eventb.core.predicate="env∈STATE ↔ STATE" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n22"/>
+        <org.eventb.core.poPredicate name="InitialStatez" org.eventb.core.predicate="∀s⦂STATE,t⦂STATE·s∈SafeStates∧s ↦ t∈env⇒t∈SafeStates" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n23"/>
+        <org.eventb.core.poPredicate name="InitialState{" org.eventb.core.predicate="C0⊆RULE" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n24"/>
+        <org.eventb.core.poPredicate name="InitialState|" org.eventb.core.predicate="∀r⦂RULE,s⦂STATE·r∈C0∧s∈SafeStates∧r ↦ s∈guard⇒step(r ↦ s)∈SafeStates" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n25"/>
+        <org.eventb.core.poPredicate name="InitialState}" org.eventb.core.predicate="R0⊆C0" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n26"/>
+        <org.eventb.core.poPredicate name="InitialState~" org.eventb.core.predicate="finite(R0)" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n27"/>
+        <org.eventb.core.poPredicate name="InitialStatf'" org.eventb.core.predicate="rank0∈R0 ↣ ℕ" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n28"/>
+        <org.eventb.core.poPredicate name="InitialStatf(" org.eventb.core.predicate="K∈RULE ↔ RULE" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n29"/>
+        <org.eventb.core.poPredicate name="InitialStatf)" org.eventb.core.predicate="K=K∼" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n30"/>
+        <org.eventb.core.poPredicate name="InitialStatf*" org.eventb.core.predicate="∀r⦂RULE·r∈RULE⇒r ↦ r∉K" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n31"/>
+        <org.eventb.core.poPredicate name="InitialStatf+" org.eventb.core.predicate="H∈RULE ↔ RULE" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n32"/>
+        <org.eventb.core.poPredicate name="InitialStatf," org.eventb.core.predicate="∀u⦂ℙ(RULE)·u⊆RULE∧finite(u)∧u≠(∅ ⦂ ℙ(RULE))⇒(∃r⦂RULE·r∈u∧H[{r}]∩u=(∅ ⦂ ℙ(RULE)))" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n33"/>
+        <org.eventb.core.poPredicate name="InitialStatf-" org.eventb.core.predicate="D⊆SafeStates" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n34"/>
+        <org.eventb.core.poPredicate name="InitialStatf." org.eventb.core.predicate="requirements⊆REQ" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n35"/>
+        <org.eventb.core.poPredicate name="InitialStatf/" org.eventb.core.predicate="Pre∈requirements → ℙ(STATE)" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n36"/>
+        <org.eventb.core.poPredicate name="InitialStatf0" org.eventb.core.predicate="Post∈requirements → ℙ(STATE)" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n37"/>
+        <org.eventb.core.poPredicate name="InitialStatf1" org.eventb.core.predicate="(R0 × R0)∩K=(∅ ⦂ ℙ(RULE×RULE))" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n38"/>
+        <org.eventb.core.poPredicate name="InitialStatf2" org.eventb.core.predicate="∀r⦂RULE,q⦂RULE·r∈R0∧q∈R0∧r ↦ q∈H⇒rank0(r)&gt;rank0(q)" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n39"/>
+        <org.eventb.core.poPredicate name="InitialStatf3" org.eventb.core.predicate="∀s⦂STATE·s∈D⇒(∃r⦂RULE·r∈R0∧r ↦ s∈guard)" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n40"/>
+        <org.eventb.core.poPredicate name="InitialStatf4" org.eventb.core.predicate="∀d⦂REQ,s⦂STATE·d∈requirements∧s∈Pre(d)∩SafeStates⇒(∃r⦂RULE·r∈R0∧r ↦ s∈guard∧step(r ↦ s)∈Post(d)∧(∀q⦂RULE·q∈R0∧q≠r∧q ↦ s∈guard⇒rank0(r)&gt;rank0(q)))" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#n41"/>
+        <org.eventb.core.poPredicate name="InitialStatf5" org.eventb.core.predicate="∀f⦂ℙ(RULE×ℤ),t⦂ℙ(RULE)·t⊆RULE∧f∈t ↣ ℕ∧finite(t)⇒finite(ran(f))" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#maxlemma1"/>
+        <org.eventb.core.poPredicate name="InitialStatf6" org.eventb.core.predicate="∀f⦂ℙ(RULE×ℤ),t⦂ℙ(RULE)·t⊆RULE∧f∈t ↣ ℕ∧t≠(∅ ⦂ ℙ(RULE))⇒ran(f)≠(∅ ⦂ ℙ(ℤ))" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#maxlemma2"/>
+        <org.eventb.core.poPredicate name="InitialStatf7" org.eventb.core.predicate="∀x⦂ℙ(ℤ)·x⊆ℕ∧finite(x)∧x≠(∅ ⦂ ℙ(ℤ))⇒max(x)∈x" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#maxlemma3"/>
+        <org.eventb.core.poPredicate name="InitialStatf8" org.eventb.core.predicate="∀x⦂ℙ(ℤ),k⦂ℤ·x⊆ℕ∧finite(x)∧x≠(∅ ⦂ ℙ(ℤ))∧k∈x⇒k≤max(x)" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#maxlemma4"/>
+        <org.eventb.core.poPredicate name="InitialStatf9" org.eventb.core.predicate="∀f⦂ℙ(RULE×ℤ),t⦂ℙ(RULE)·t⊆RULE∧f∈t ↣ ℕ∧finite(t)∧t≠(∅ ⦂ ℙ(RULE))⇒(∃r⦂RULE·r∈t∧(∀q⦂RULE·q∈t∧q≠r⇒f(r)&gt;f(q)))" org.eventb.core.source="/RRBAS-Dynamic/DynamicRuleDomain.buc|org.eventb.core.contextFile#DynamicRuleDomain|org.eventb.core.axiom#maxlemma5"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="ABSHYP" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poStamp="0">
+        <org.eventb.core.poIdentifier name="state" org.eventb.core.type="STATE"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poSequent name="INITIALISATION/state_safe/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  establishment" org.eventb.core.poStamp="0">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#EVTALLHYPDynamicRuleDomaip">
+            <org.eventb.core.poPredicate name="'" org.eventb.core.predicate="state'∈InitialStates" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.event#n3|org.eventb.core.action#n0"/>
+        </org.eventb.core.poPredicateSet>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="state'∈SafeStates" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.invariant#n2"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.event#n3"/>
+        <org.eventb.core.poSource name="SEQHYS" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.invariant#n2"/>
+        <org.eventb.core.poSelHint name="SEQHYT" org.eventb.core.poSelHintFst="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poSelHintSnd="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poSequent#INITIALISATION\/state_safe\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
+        <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP|org.eventb.core.poPredicate#PRD0"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poSequent name="INITIALISATION/initial_state/FIS" org.eventb.core.accurate="true" org.eventb.core.poDesc="Feasibility of action" org.eventb.core.poStamp="0">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#EVTALLHYPDynamicRuleDomaip"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="InitialStates≠(∅ ⦂ ℙ(STATE))" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.event#n3|org.eventb.core.action#n0"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.event#n3|org.eventb.core.action#n0"/>
+        <org.eventb.core.poSelHint name="SEQHYS" org.eventb.core.poSelHintFst="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poSelHintSnd="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#EVTALLHYPDynamicRuleDomaip"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poPredicateSet name="EVTIDENTDynamicRuleDomaip" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#CTXHYP" org.eventb.core.poStamp="0">
+        <org.eventb.core.poIdentifier name="state'" org.eventb.core.type="STATE"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="EVTALLHYPDynamicRuleDomaip" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#EVTIDENTDynamicRuleDomaip" org.eventb.core.poStamp="0"/>
+    <org.eventb.core.poSequent name="React/state_safe/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="0">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#EVTALLHYPDynamicRuleDomaiq"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="next∈SafeStates" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.invariant#n2"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.event#n4"/>
+        <org.eventb.core.poSource name="SEQHYS" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.invariant#n2"/>
+        <org.eventb.core.poSelHint name="SEQHYT" org.eventb.core.poSelHintFst="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poSequent#React\/state_safe\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
+        <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP|org.eventb.core.poPredicate#PRD0"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poPredicateSet name="EVTIDENTDynamicRuleDomaiq" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poStamp="0">
+        <org.eventb.core.poIdentifier name="next" org.eventb.core.type="STATE"/>
+        <org.eventb.core.poIdentifier name="state'" org.eventb.core.type="STATE"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="EVTALLHYPDynamicRuleDomaiq" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#EVTIDENTDynamicRuleDomaiq" org.eventb.core.poStamp="0">
+        <org.eventb.core.poPredicate name="PRD0" org.eventb.core.predicate="next∈SafeStates" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.event#n4|org.eventb.core.guard#n1"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poSequent name="Environment/state_safe/INV" org.eventb.core.accurate="true" org.eventb.core.poDesc="Invariant  preservation" org.eventb.core.poStamp="0">
+        <org.eventb.core.poPredicateSet name="SEQHYP" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#EVTALLHYPDynamicRuleDomair"/>
+        <org.eventb.core.poPredicate name="SEQHYQ" org.eventb.core.predicate="next∈SafeStates" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.invariant#n2"/>
+        <org.eventb.core.poSource name="SEQHYR" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.event#n5"/>
+        <org.eventb.core.poSource name="SEQHYS" org.eventb.core.poRole="DEFAULT" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.invariant#n2"/>
+        <org.eventb.core.poSelHint name="SEQHYT" org.eventb.core.poSelHintFst="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poSelHintSnd="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poSequent#Environment\/state_safe\/INV|org.eventb.core.poPredicateSet#SEQHYP"/>
+        <org.eventb.core.poSelHint name="SEQHYU" org.eventb.core.poSelHintFst="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP|org.eventb.core.poPredicate#PRD0"/>
+    </org.eventb.core.poSequent>
+    <org.eventb.core.poPredicateSet name="EVTIDENTDynamicRuleDomair" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poStamp="0">
+        <org.eventb.core.poIdentifier name="next" org.eventb.core.type="STATE"/>
+        <org.eventb.core.poIdentifier name="state'" org.eventb.core.type="STATE"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="EVTALLHYPDynamicRuleDomair" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#EVTIDENTDynamicRuleDomair" org.eventb.core.poStamp="0">
+        <org.eventb.core.poPredicate name="PRD0" org.eventb.core.predicate="state ↦ next∈env" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.event#n5|org.eventb.core.guard#n1"/>
+    </org.eventb.core.poPredicateSet>
+    <org.eventb.core.poPredicateSet name="EVTALLHYPDynamicRuleDomais" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poStamp="0"/>
+    <org.eventb.core.poPredicateSet name="EVTALLHYPDynamicRuleDomait" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ALLHYP" org.eventb.core.poStamp="0"/>
+    <org.eventb.core.poPredicateSet name="ALLHYP" org.eventb.core.parentSet="/RRBAS-Dynamic/SafeReaction.bpo|org.eventb.core.poFile#SafeReaction|org.eventb.core.poPredicateSet#ABSHYP" org.eventb.core.poStamp="0">
+        <org.eventb.core.poPredicate name="PRD0" org.eventb.core.predicate="state∈SafeStates" org.eventb.core.source="/RRBAS-Dynamic/SafeReaction.bum|org.eventb.core.machineFile#SafeReaction|org.eventb.core.invariant#n2"/>
+    </org.eventb.core.poPredicateSet>
+</org.eventb.core.poFile>

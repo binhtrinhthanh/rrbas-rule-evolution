@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<org.eventb.core.contextFile org.eventb.core.configuration="org.eventb.core.fwd" version="3">
+  <org.eventb.core.carrierSet name="n0" org.eventb.core.identifier="STATE" />
+  <org.eventb.core.carrierSet name="n1" org.eventb.core.identifier="RULE" />
+  <org.eventb.core.carrierSet name="n2" org.eventb.core.identifier="REQ" />
+  <org.eventb.core.constant name="n3" org.eventb.core.identifier="SafeStates" />
+  <org.eventb.core.constant name="n4" org.eventb.core.identifier="InitialStates" />
+  <org.eventb.core.constant name="n5" org.eventb.core.identifier="guard" />
+  <org.eventb.core.constant name="n6" org.eventb.core.identifier="step" />
+  <org.eventb.core.constant name="n7" org.eventb.core.identifier="env" />
+  <org.eventb.core.constant name="n8" org.eventb.core.identifier="C0" />
+  <org.eventb.core.constant name="n9" org.eventb.core.identifier="R0" />
+  <org.eventb.core.constant name="n10" org.eventb.core.identifier="rank0" />
+  <org.eventb.core.constant name="n11" org.eventb.core.identifier="K" />
+  <org.eventb.core.constant name="n12" org.eventb.core.identifier="H" />
+  <org.eventb.core.constant name="n13" org.eventb.core.identifier="D" />
+  <org.eventb.core.constant name="n14" org.eventb.core.identifier="requirements" />
+  <org.eventb.core.constant name="n15" org.eventb.core.identifier="Pre" />
+  <org.eventb.core.constant name="n16" org.eventb.core.identifier="Post" />
+  <org.eventb.core.axiom name="n17" org.eventb.core.label="safe_type" org.eventb.core.predicate="SafeStates ⊆ STATE" />
+  <org.eventb.core.axiom name="n18" org.eventb.core.label="initial_type" org.eventb.core.predicate="InitialStates ⊆ SafeStates" />
+  <org.eventb.core.axiom name="n19" org.eventb.core.label="initial_exists" org.eventb.core.predicate="InitialStates ≠ ∅" />
+  <org.eventb.core.axiom name="n20" org.eventb.core.label="guard_type" org.eventb.core.predicate="guard ∈ RULE ↔ STATE" />
+  <org.eventb.core.axiom name="n21" org.eventb.core.label="step_type" org.eventb.core.predicate="step ∈ RULE × STATE → STATE" />
+  <org.eventb.core.axiom name="n22" org.eventb.core.label="env_type" org.eventb.core.predicate="env ∈ STATE ↔ STATE" />
+  <org.eventb.core.axiom name="n23" org.eventb.core.label="env_contract" org.eventb.core.predicate="∀s,t · s ∈ SafeStates ∧ s ↦ t ∈ env ⇒ t ∈ SafeStates" />
+  <org.eventb.core.axiom name="n24" org.eventb.core.label="certificate_type" org.eventb.core.predicate="C0 ⊆ RULE" />
+  <org.eventb.core.axiom name="n25" org.eventb.core.label="initial_certificate_contract" org.eventb.core.predicate="∀r,s · r ∈ C0 ∧ s ∈ SafeStates ∧ r ↦ s ∈ guard ⇒ step(r ↦ s) ∈ SafeStates" />
+  <org.eventb.core.axiom name="n26" org.eventb.core.label="initial_rules" org.eventb.core.predicate="R0 ⊆ C0" />
+  <org.eventb.core.axiom name="n27" org.eventb.core.label="initial_rules_finite" org.eventb.core.predicate="finite(R0)" />
+  <org.eventb.core.axiom name="n28" org.eventb.core.label="initial_priority" org.eventb.core.predicate="rank0 ∈ R0 ↣ ℕ" />
+  <org.eventb.core.axiom name="n29" org.eventb.core.label="K_type" org.eventb.core.predicate="K ∈ RULE ↔ RULE" />
+  <org.eventb.core.axiom name="n30" org.eventb.core.label="K_symmetric" org.eventb.core.predicate="K = K∼" />
+  <org.eventb.core.axiom name="n31" org.eventb.core.label="K_irreflexive" org.eventb.core.predicate="∀r · r ∈ RULE ⇒ r ↦ r ∉ K" />
+  <org.eventb.core.axiom name="n32" org.eventb.core.label="H_type" org.eventb.core.predicate="H ∈ RULE ↔ RULE" />
+  <org.eventb.core.axiom name="n33" org.eventb.core.label="H_acyclic" org.eventb.core.predicate="∀u · u ⊆ RULE ∧ finite(u) ∧ u ≠ ∅ ⇒ (∃r · r ∈ u ∧ H[{r}] ∩ u = ∅)" />
+  <org.eventb.core.axiom name="n34" org.eventb.core.label="D_type" org.eventb.core.predicate="D ⊆ SafeStates" />
+  <org.eventb.core.axiom name="n35" org.eventb.core.label="requirements_type" org.eventb.core.predicate="requirements ⊆ REQ" />
+  <org.eventb.core.axiom name="n36" org.eventb.core.label="pre_type" org.eventb.core.predicate="Pre ∈ requirements → ℙ(STATE)" />
+  <org.eventb.core.axiom name="n37" org.eventb.core.label="post_type" org.eventb.core.predicate="Post ∈ requirements → ℙ(STATE)" />
+  <org.eventb.core.axiom name="n38" org.eventb.core.label="initial_compatibility" org.eventb.core.predicate="(R0 × R0) ∩ K = ∅" />
+  <org.eventb.core.axiom name="n39" org.eventb.core.label="initial_precedence" org.eventb.core.predicate="∀r,q · r ∈ R0 ∧ q ∈ R0 ∧ r ↦ q ∈ H ⇒ rank0(r) &gt; rank0(q)" />
+  <org.eventb.core.axiom name="n40" org.eventb.core.label="initial_coverage" org.eventb.core.predicate="∀s · s ∈ D ⇒ (∃r · r ∈ R0 ∧ r ↦ s ∈ guard)" />
+  <org.eventb.core.axiom name="n41" org.eventb.core.label="initial_response" org.eventb.core.predicate="∀d,s · d ∈ requirements ∧ s ∈ Pre(d) ∩ SafeStates ⇒ (∃r · r ∈ R0 ∧ r ↦ s ∈ guard ∧ step(r ↦ s) ∈ Post(d) ∧ (∀q · q ∈ R0 ∧ q ≠ r ∧ q ↦ s ∈ guard ⇒ rank0(r) &gt; rank0(q)))" />
+  <org.eventb.core.axiom name="maxlemma1" org.eventb.core.label="ran_finite" org.eventb.core.predicate="∀f,t · t ⊆ RULE ∧ f ∈ t ↣ ℕ ∧ finite(t) ⇒ finite(ran(f))" org.eventb.core.theorem="true" />
+  <org.eventb.core.axiom name="maxlemma2" org.eventb.core.label="ran_nonempty" org.eventb.core.predicate="∀f,t · t ⊆ RULE ∧ f ∈ t ↣ ℕ ∧ t ≠ ∅ ⇒ ran(f) ≠ ∅" org.eventb.core.theorem="true" />
+  <org.eventb.core.axiom name="maxlemma3" org.eventb.core.label="max_member" org.eventb.core.predicate="∀x · x ⊆ ℕ ∧ finite(x) ∧ x ≠ ∅ ⇒ max(x) ∈ x" org.eventb.core.theorem="true" />
+  <org.eventb.core.axiom name="maxlemma4" org.eventb.core.label="max_bound" org.eventb.core.predicate="∀x,k · x ⊆ ℕ ∧ finite(x) ∧ x ≠ ∅ ∧ k ∈ x ⇒ k ≤ max(x)" org.eventb.core.theorem="true" />
+  <org.eventb.core.axiom name="maxlemma5" org.eventb.core.label="max_rule" org.eventb.core.predicate="∀f,t · t ⊆ RULE ∧ f ∈ t ↣ ℕ ∧ finite(t) ∧ t ≠ ∅ ⇒ (∃r · r ∈ t ∧ (∀q · q ∈ t ∧ q ≠ r ⇒ f(r)&gt;f(q)))" org.eventb.core.theorem="true" />
+</org.eventb.core.contextFile>

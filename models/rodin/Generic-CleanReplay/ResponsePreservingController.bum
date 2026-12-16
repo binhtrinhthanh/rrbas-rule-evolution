@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" version="5">
+  <org.eventb.core.refinesMachine name="n0" org.eventb.core.target="CertifiedController" />
+  <org.eventb.core.seesContext name="n1" org.eventb.core.target="DynamicRuleDomain" />
+  <org.eventb.core.variable name="n2" org.eventb.core.identifier="state" />
+  <org.eventb.core.variable name="n3" org.eventb.core.identifier="certified" />
+  <org.eventb.core.variable name="n4" org.eventb.core.identifier="rules" />
+  <org.eventb.core.variable name="n5" org.eventb.core.identifier="priority" />
+  <org.eventb.core.invariant name="n6" org.eventb.core.label="compatibility" org.eventb.core.predicate="(rules × rules) ∩ K = ∅" />
+  <org.eventb.core.invariant name="n7" org.eventb.core.label="precedence" org.eventb.core.predicate="∀r,q · r ∈ rules ∧ q ∈ rules ∧ r ↦ q ∈ H ⇒ priority(r) &gt; priority(q)" />
+  <org.eventb.core.invariant name="n8" org.eventb.core.label="coverage" org.eventb.core.predicate="∀s · s ∈ D ⇒ (∃r · r ∈ rules ∧ r ↦ s ∈ guard)" />
+  <org.eventb.core.invariant name="n9" org.eventb.core.label="response" org.eventb.core.predicate="∀d,s · d ∈ requirements ∧ s ∈ Pre(d) ∩ SafeStates ⇒ (∃r · r ∈ rules ∧ r ↦ s ∈ guard ∧ step(r ↦ s) ∈ Post(d) ∧ (∀q · q ∈ rules ∧ q ≠ r ∧ q ↦ s ∈ guard ⇒ priority(r) &gt; priority(q)))" />
+  <org.eventb.core.invariant name="n10" org.eventb.core.label="availability" org.eventb.core.predicate="∀s · s ∈ D ∪ (union(Pre[requirements]) ∩ SafeStates) ⇒ (∃r · r ∈ rules ∧ r ↦ s ∈ guard ∧ (∀q · q ∈ rules ∧ q ≠ r ∧ q ↦ s ∈ guard ⇒ priority(r) &gt; priority(q)))" org.eventb.core.theorem="true" />
+  <org.eventb.core.event name="n11" org.eventb.core.label="INITIALISATION" org.eventb.core.convergence="0" org.eventb.core.extended="false">
+    <org.eventb.core.action name="n0" org.eventb.core.label="initial_state" org.eventb.core.assignment="state :∈ InitialStates" />
+    <org.eventb.core.action name="n1" org.eventb.core.label="init_cert" org.eventb.core.assignment="certified ≔ C0" />
+    <org.eventb.core.action name="n2" org.eventb.core.label="init_rules" org.eventb.core.assignment="rules ≔ R0" />
+    <org.eventb.core.action name="n3" org.eventb.core.label="init_priority" org.eventb.core.assignment="priority ≔ rank0" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n12" org.eventb.core.label="React" org.eventb.core.convergence="0" org.eventb.core.extended="true">
+    <org.eventb.core.refinesEvent name="n0" org.eventb.core.target="React" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n13" org.eventb.core.label="Environment" org.eventb.core.convergence="0" org.eventb.core.extended="true">
+    <org.eventb.core.refinesEvent name="n0" org.eventb.core.target="Environment" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n14" org.eventb.core.label="Certify" org.eventb.core.convergence="0" org.eventb.core.extended="true">
+    <org.eventb.core.refinesEvent name="n0" org.eventb.core.target="Certify" />
+  </org.eventb.core.event>
+  <org.eventb.core.event name="n15" org.eventb.core.label="UpdateRules" org.eventb.core.convergence="0" org.eventb.core.extended="true">
+    <org.eventb.core.refinesEvent name="n0" org.eventb.core.target="UpdateRules" />
+    <org.eventb.core.guard name="n1" org.eventb.core.label="candidate_compatibility" org.eventb.core.predicate="(cand × cand) ∩ K = ∅" />
+    <org.eventb.core.guard name="n2" org.eventb.core.label="candidate_precedence" org.eventb.core.predicate="∀r,q · r ∈ cand ∧ q ∈ cand ∧ r ↦ q ∈ H ⇒ rank(r) &gt; rank(q)" />
+    <org.eventb.core.guard name="n3" org.eventb.core.label="candidate_coverage" org.eventb.core.predicate="∀s · s ∈ D ⇒ (∃r · r ∈ cand ∧ r ↦ s ∈ guard)" />
+    <org.eventb.core.guard name="n4" org.eventb.core.label="candidate_response" org.eventb.core.predicate="∀d,s · d ∈ requirements ∧ s ∈ Pre(d) ∩ SafeStates ⇒ (∃r · r ∈ cand ∧ r ↦ s ∈ guard ∧ step(r ↦ s) ∈ Post(d) ∧ (∀q · q ∈ cand ∧ q ≠ r ∧ q ↦ s ∈ guard ⇒ rank(r) &gt; rank(q)))" />
+  </org.eventb.core.event>
+</org.eventb.core.machineFile>
