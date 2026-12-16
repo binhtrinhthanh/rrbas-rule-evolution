@@ -1,0 +1,2 @@
+# Python 3.12. The other Python experiments use the standard library.
+numpy==2.3.5
